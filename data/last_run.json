@@ -1,18 +1,18 @@
 {
-  "ran_at": "2026-11-28T00:44:33.380921Z",
-  "event_count": 155,
+  "ran_at": "2026-11-28T23:00:58.298685Z",
+  "event_count": 145,
   "sources": {
     "baligasm": {
       "status": "error",
-      "count": 138,
+      "count": 136,
       "normalized": 0,
-      "normalize_errors": 138,
-      "error": "138 event(s) failed normalization"
+      "normalize_errors": 136,
+      "error": "136 event(s) failed normalization"
     },
     "balisquad": {
       "status": "ok",
-      "count": 50,
-      "normalized": 50
+      "count": 51,
+      "normalized": 51
     },
     "bitcoinid_bali": {
       "status": "ok",
@@ -39,8 +39,8 @@
     },
     "honeycombers": {
       "status": "ok",
-      "count": 32,
-      "normalized": 32
+      "count": 26,
+      "normalized": 26
     },
     "luma": {
       "status": "ok",
@@ -54,8 +54,8 @@
     },
     "miranesia": {
       "status": "ok",
-      "count": 24,
-      "normalized": 24
+      "count": 23,
+      "normalized": 23
     },
     "notion_favolist": {
       "status": "ok",
@@ -64,8 +64,8 @@
     },
     "now_bali": {
       "status": "ok",
-      "count": 5,
-      "normalized": 5
+      "count": 3,
+      "normalized": 3
     },
     "tropicalnomad": {
       "status": "error",
