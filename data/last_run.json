@@ -1,13 +1,13 @@
 {
-  "ran_at": "2026-11-28T23:00:58.298685Z",
-  "event_count": 145,
+  "ran_at": "2026-11-29T23:24:23.478144Z",
+  "event_count": 139,
   "sources": {
     "baligasm": {
       "status": "error",
-      "count": 136,
+      "count": 135,
       "normalized": 0,
-      "normalize_errors": 136,
-      "error": "136 event(s) failed normalization"
+      "normalize_errors": 135,
+      "error": "135 event(s) failed normalization"
     },
     "balisquad": {
       "status": "ok",
@@ -39,13 +39,13 @@
     },
     "honeycombers": {
       "status": "ok",
-      "count": 26,
-      "normalized": 26
+      "count": 27,
+      "normalized": 27
     },
     "luma": {
       "status": "ok",
-      "count": 9,
-      "normalized": 9
+      "count": 8,
+      "normalized": 8
     },
     "meetup": {
       "status": "ok",
@@ -54,8 +54,8 @@
     },
     "miranesia": {
       "status": "ok",
-      "count": 23,
-      "normalized": 23
+      "count": 19,
+      "normalized": 19
     },
     "notion_favolist": {
       "status": "ok",
@@ -70,8 +70,8 @@
     "tropicalnomad": {
       "status": "error",
       "count": 0,
-      "normalized": 0,
-      "error": "parser assert failed: yielded 0 raw events (no dated links)"
+      "error": "RuntimeError: parser assert failed: no event payloads on https://tropicalnomad.id/events",
+      "normalized": 0
     },
     "bstc": {
       "status": "ok",
