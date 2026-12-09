@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:lewagon-event-calendar
 BEGIN:VEVENT
 UID:6de3b0c930e929c0c27ba2b8f56408614c2435e0@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:ATOMIC 17
 LOCATION:Atomic 17\, Renaissance Nusa Dua\, Bali
@@ -24,7 +24,7 @@ DTEND:20261208T170000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d813c53654d76fe0add18d1928ad98cfb61e0165@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Cascayu Promotion
 LOCATION:Cascayu\, Renaissance Nusa Dua\, Bali
@@ -41,7 +41,7 @@ DTEND:20261210T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:0df049e7439a69c60b7238bb13ffa8ba563a29af@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Glow and Unwid
 LOCATION:THE SPA\, Renaissance Nusa Dua Resort
@@ -59,7 +59,7 @@ DTEND:20261231T150000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:aae504cd2c37611f8058b72502974be0cc4b293f@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:CIRCA Friday Luigis x SAY LESS
 LOCATION:Luigis Hot Pizza\, Jl. Batu Mejan Canggu\, Canggu\, Kec. Kuta Utar
@@ -78,7 +78,7 @@ DTEND:20270107T160000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:05244dd9a65f7b253484ed1e1d5b26e762e74c22@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:FESTIVE SEASON BY MR.SMASH BURGER – CHRISMASH COMBO
 LOCATION:Mr.Smash Burger\, Gg. Asri I No.42\, Tibubeneng\, Kec. Kuta Utara\
@@ -99,7 +99,7 @@ DTEND:20261231T155900Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bd2650629b572cb51b197ad61cc758c85165e119@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Trauma Release Training
 LOCATION:Surya Kembar Villas\, Jl. Cempaka\, banjar kumbuh\, Mas\, Kecamata
@@ -117,8 +117,8 @@ DTEND;VALUE=DATE:20261211
 END:VEVENT
 BEGIN:VEVENT
 UID:11441254c25b1641b203c8559eb5f884c8d6c2aa@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
+DTSTAMP:20261209T025707Z
+SEQUENCE:1
 SUMMARY:Amarta Sunday Market by the Sea
 LOCATION:Amarta Beach Retreat\, Banjar Pasut\, Tibubiu\, Kerambitan\, Taban
  an Regency\, Bali 82161
@@ -131,196 +131,13 @@ DESCRIPTION:THE FIRST SUNDAY MARKET IN TABANAN IS HERE! Introducing Amarta
  ers.com/bali/event/amarta-sunday-market-by-the-sea/\n\nPlease verify with 
  the organizer before attending.
 URL:https://thehoneycombers.com/bali/event/amarta-sunday-market-by-the-sea/
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 DTSTART:20261206T000000Z
 DTEND:20261231T110000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:ac80d5566fde19680b65864f58a9542d2ef1bc69@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
-SUMMARY:Generate Leads with AI Agents – Coworking Session\, Canggu
-LOCATION:Lush Kitchen - all day Cafe & Grill. Healthy Food\, Canggu
-DESCRIPTION:1 going · Bring one task you do every week and wish you didn't
-  – lead gen\, research\, chasing clients\, an inbox that never empties. 
- Pick the one that eat...\n\nMore info: https://balisquad.com/event/jordan-
- kdnEK1\n\nPlease verify with the organizer before attending.
-URL:https://balisquad.com/event/jordan-kdnEK1
-STATUS:CANCELLED
-DTSTART:20261207T030000Z
-DTEND:20261207T060000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:baf4ff7d9d335d1b153ff12a644af4f3f43671c5@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
-SUMMARY:Upcoming tech and AI events
-LOCATION:Uluwatu
-DESCRIPTION:See upcoming tech and AI events in Bali\, with dates\, areas\, 
- and which ones are free. RSVP on BaliSquad.\n\nMore info: https://balisqua
- d.com/event/category/tech\n\nPlease verify with the organizer before atten
- ding.
-URL:https://balisquad.com/event/category/tech
-STATUS:CANCELLED
-DTSTART:20261207T060000Z
-DTEND:20261207T070000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:348c6ed9046178194d57da319ff9094acb3810c8@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:3
-SUMMARY:AI Coworking Session - Free AI Credits
-LOCATION:BukitHub Coworking ( 24x7 )\, Uluwatu
-DESCRIPTION:7 going · AI Coworking Session at Bukithub. Everyone is welcom
- e. Whether you're new to AI\, exploring ideas\, or already building and sh
- ipping projects\, t...\n\nMore info: https://balisquad.com/event/bukitsoci
- al-1qt8BQ\n\nPlease verify with the organizer before attending.
-URL:https://balisquad.com/event/bukitsocial-1qt8BQ
-STATUS:CONFIRMED
-DTSTART:20261207T060000Z
-DTEND:20261207T090000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:bac82ab713bd997c556e35c122940ad50b6bf9c5@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
-SUMMARY:Events in Uluwatu
-LOCATION:Uluwatu
-DESCRIPTION:Find public events in Uluwatu\, Bali. Sports\, social\, wellnes
- s\, tech and AI\, and community meetups — browse and RSVP on BaliSquad.\
- n\nMore info: https://balisquad.com/event/in/uluwatu\n\nPlease verify with
-  the organizer before attending.
-URL:https://balisquad.com/event/in/uluwatu
-STATUS:CANCELLED
-DTSTART:20261207T060000Z
-DTEND:20261207T070000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:1c37535b208397c920833353f332ee547bce0784@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
-SUMMARY:Upcoming sports events
-LOCATION:Kuta
-DESCRIPTION:See upcoming sports events in Bali\, with dates\, areas\, and w
- hich ones are free. RSVP on BaliSquad.\n\nMore info: https://balisquad.com
- /event/category/sports\n\nPlease verify with the organizer before attendin
- g.
-URL:https://balisquad.com/event/category/sports
-STATUS:CANCELLED
-DTSTART:20261207T080000Z
-DTEND:20261207T090000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:bd428b5afc1633743f2919f1fb111aa6143417cc@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
-SUMMARY:Badminton Afternoon
-LOCATION:KUBA Kuta Badminton Hall
-DESCRIPTION:1 going · 🏸 BADMINTON TIME! Looking for a fun way to stay a
- ctive and meet new people? Join us for a friendly badminton session! Wheth
- er you’re a beginn...\n\nMore info: https://balisquad.com/event/mia-ann-
- dqpE40\n\nPlease verify with the organizer before attending.
-URL:https://balisquad.com/event/mia-ann-dqpE40
-STATUS:CANCELLED
-DTSTART:20261207T080000Z
-DTEND:20261207T100000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:9330061662935d3d363bdb1fc643537199c84c87@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
-SUMMARY:Events in Kuta
-LOCATION:Kuta
-DESCRIPTION:Find public events in Kuta\, Bali. Sports\, social\, wellness\,
-  tech and AI\, and community meetups — browse and RSVP on BaliSquad.\n\n
- More info: https://balisquad.com/event/in/kuta\n\nPlease verify with the o
- rganizer before attending.
-URL:https://balisquad.com/event/in/kuta
-STATUS:CANCELLED
-DTSTART:20261207T080000Z
-DTEND:20261207T090000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:b037ffae7291dc5a41b010a87b8326fd0fc5fd7d@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:3
-SUMMARY:Welcome Drinks
-LOCATION:Tribal Bali Coworking Hostel\, Canggu
-DESCRIPTION:2 going · ​Meet. Connect. Feel at home. ​Every Monday\, we
-  invite you to join a casual gathering designed to help you settle in\, me
- et fellow Tribalers\, a...\n\nMore info: https://balisquad.com/event/triba
- l-bali-1-ZOr-zt\n\nPlease verify with the organizer before attending.
-URL:https://balisquad.com/event/tribal-bali-1-ZOr-zt
-STATUS:CONFIRMED
-DTSTART:20261207T093000Z
-DTEND:20261207T103000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:ea1a04ba72d84989c45c5f7a939950e4d7cac691@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
-SUMMARY:Books and Banter: Shoe Dog: A Memoir by the Creator of Nike by Phil
-  Knight
-LOCATION:B Work Bali\, Jl. Nelayan No.9C\, Canggu\, Kec. Kuta Utara\, Kabup
- aten Badung\, Bali 80361\, Indonesia
-DESCRIPTION:Elevate your professional journey with BWork. Our calendar is p
- acked with networking\, skill-sharing workshops\, and community mixers des
- igned to help you grow. Register: https://luma.com/ofwgu2vh\n\nMore info: 
- https://luma.com/ofwgu2vh\n\nPlease verify with the organizer before atten
- ding.
-URL:https://luma.com/ofwgu2vh
-STATUS:CONFIRMED
-DTSTART:20261207T100000Z
-DTEND:20261207T113000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:2d40745f5e576dde3c7ce7ec0534b057b8aeb6c4@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:3
-SUMMARY:Monday Padel Beginner Friendly - Ola Social
-LOCATION:OLA Socials Padel\, Uluwatu
-DESCRIPTION:11 going · Details Come Join us for perfect mix of fun\, fitne
- ss\, and friendly competition! 🏸💦💪 ⌚ When : Monday\, 19:00-20:3
- 0 WITA 📍 Where : Ola Socia...\n\nMore info: https://balisquad.com/event
- /bukitsocial-IaHAEN\n\nPlease verify with the organizer before attending.
-URL:https://balisquad.com/event/bukitsocial-IaHAEN
-STATUS:CONFIRMED
-DTSTART:20261207T110000Z
-DTEND:20261207T123000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:b565fae4018cfd3cdc261d362d3db678739431da@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
-SUMMARY:🌴 Add a Little Trivia to Your December Plans in Ubud!
-LOCATION:The Melting Pot Saloon\, Ubud
-DESCRIPTION:1 going · Spending December in Bali and looking for something 
- fun to do during the week? Come join us at The Melting Pot Saloon for our 
- weekly Monday Qu...\n\nMore info: https://balisquad.com/event/the-melting-
- pot-saloon-pmGLzG\n\nPlease verify with the organizer before attending.
-URL:https://balisquad.com/event/the-melting-pot-saloon-pmGLzG
-STATUS:CONFIRMED
-DTSTART:20261207T120000Z
-DTEND:20261207T140000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:5a74b19784017ff7fc51ce499a88c04538e7f378@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
-SUMMARY:Events in Ubud
-LOCATION:Ubud
-DESCRIPTION:Find public events in Ubud\, Bali. Sports\, social\, wellness\,
-  tech and AI\, and community meetups — browse and RSVP on BaliSquad.\n\n
- More info: https://balisquad.com/event/in/ubud\n\nPlease verify with the o
- rganizer before attending.
-URL:https://balisquad.com/event/in/ubud
-STATUS:CONFIRMED
-DTSTART:20261207T120000Z
-DTEND:20261207T130000Z
-END:VEVENT
-BEGIN:VEVENT
 UID:5c557059f6f5645e99d56904a0e6d901ee803ef5@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Upcoming business and startup events
 LOCATION:Canggu
@@ -335,7 +152,7 @@ DTEND:20261208T040000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:9eec372f82762bef31d62174c7590de21555c0ac@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Events in Canggu
 LOCATION:Canggu
@@ -350,8 +167,8 @@ DTEND:20261208T040000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:fcda82ea75bda6dce5ca7cb1ba1b36de32473983@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
+DTSTAMP:20261209T025707Z
+SEQUENCE:1
 SUMMARY:Mastermind: Tribal Solutions
 LOCATION:Tribal Bali Coworking Hostel\, Canggu
 DESCRIPTION:1 going · ​Join us for the Tribal Solutions: a dynamic 1-hou
@@ -359,13 +176,13 @@ DESCRIPTION:1 going · ​Join us for the Tribal Solutions: a dynamic 1-hou
  made! ​Here’s how it...\n\nMore info: https://balisquad.com/event/trib
  al-bali-1-BRNZ8m\n\nPlease verify with the organizer before attending.
 URL:https://balisquad.com/event/tribal-bali-1-BRNZ8m
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 DTSTART:20261208T030000Z
 DTEND:20261208T040000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:973190d57a5f8a25435cd5f23df25010f3bae6f3@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Upcoming social events
 LOCATION:Uluwatu
@@ -380,7 +197,7 @@ DTEND:20261208T060000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:46760ae2460a5d4fc599513f3449c10c7adc9cd0@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:3
 SUMMARY:Beginner Indonesian Language Class
 LOCATION:BukitHub Coworking ( 24x7 )\, Uluwatu
@@ -395,7 +212,7 @@ DTEND:20261208T060000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:f0eba8741506764b1ff24bc410bd0c301c365761@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Events in Uluwatu
 LOCATION:Uluwatu
@@ -410,7 +227,7 @@ DTEND:20261208T060000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:f8cbe7cba7374e1a306fcb8f3c92df67e1305a58@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:3
 SUMMARY:Tuesday Game Night at Hatch
 LOCATION:Hatch Uluwatu
@@ -425,7 +242,7 @@ DTEND:20261208T154500Z
 END:VEVENT
 BEGIN:VEVENT
 UID:003f970e9a9e0eb967e8b36f55ef63069f1df574@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Founders Helping Founders – Solve Business Challenges Together
 LOCATION:Little Brew Bali\, Others
@@ -440,7 +257,7 @@ DTEND:20261208T100000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d1a07f3fb3087700a3711d7e5c599c634c1031f7@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Agentic Engineering Meetup
 LOCATION:Bitcoin House\, Canggu
@@ -459,7 +276,7 @@ DTEND:20261208T103000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:01e475073deca14091201910abd28a32a76e6791@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Staying Sharp When AI Does the Work
 LOCATION:Outpost Ubud Penestanan\, Sayan
@@ -477,7 +294,7 @@ DTEND:20261208T100000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:be49ff5cdb8ad986a5574f67cd2926aed24f14a7@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:1
 SUMMARY:DEEP READ - Different books. Shared discoveries.
 LOCATION:AT 06 ( Dine | Coworking | Gym | Wellness | Events | Catering ) TR
@@ -493,7 +310,7 @@ DTEND:20261208T113000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbb2d4712d7fbcfaa485481f142dfcc2b2680e3@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Live music by Eva Scolaro at 7PM Pererenan
 LOCATION:7AM bakers 7PM Pererenan\, Jl. Pantai Pererenan No.164\, Pererenan
@@ -513,7 +330,7 @@ DTEND:20261208T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:769593000631e4697fb26d407167deb796e42f15@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:AI For Everyone with Harry Verity
 LOCATION:B Work Bali\, Jl. Nelayan No.9C\, Canggu\, Kec. Kuta Utara\, Kabup
@@ -530,7 +347,7 @@ DTEND:20261208T123000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:f1487162b3d03ad0d38b47599c001bed9c4b6858@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:AI For Everyone with Harry Verity
 LOCATION:B Work\, Canggu
@@ -549,8 +366,8 @@ DTEND:20261208T123000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:3e93bc47d95a9004d547b64d30f7fdbf97cb5e86@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
+DTSTAMP:20261209T025707Z
+SEQUENCE:1
 SUMMARY:The 8 Ball Classic Tournament | Every Tuesday 7PM 🎱
 LOCATION:The Green Felt Billiard Hall Bali\, Canggu
 DESCRIPTION:1 going · The 8 Ball Classic @ The Green Felt 🎱🏆 Our wee
@@ -559,13 +376,13 @@ DESCRIPTION:1 going · The 8 Ball Classic @ The Green Felt 🎱🏆 Our wee
  /the-green-felt-_TR-II\n\nPlease verify with the organizer before attendin
  g.
 URL:https://balisquad.com/event/the-green-felt-_TR-II
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 DTSTART:20261208T110000Z
 DTEND:20261208T120000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:117d65b2a016673c490542cbc46f8d9f6181d07d@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Upcoming parties
 LOCATION:Canggu
@@ -579,7 +396,7 @@ DTEND:20261208T123000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:7855fe09aa413d8f86f619e9ba26aea943350931@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:SECRET COMEDY IN CANGGU
 LOCATION:The Room Bar - Bali\, Canggu
@@ -594,7 +411,7 @@ DTEND:20261208T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:87389e0e3c6fb6fef853276e36840be5b6304162@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Upcoming sports events
 LOCATION:Jimbaran
@@ -609,7 +426,7 @@ DTEND:20261208T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:baa2cc55a53b5f1c45905720da8dc6597b1b640d@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:3
 SUMMARY:Badminton Tuesday 3C2H
 LOCATION:Lining Badminton Hall\, Jimbaran
@@ -624,7 +441,7 @@ DTEND:20261208T140000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:3e1698f0b2cb163adc067a61e4c93a0d409763ee@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Events in Jimbaran
 LOCATION:Jimbaran
@@ -639,7 +456,7 @@ DTEND:20261208T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:1bdb03c421c0598802f7dd30f757b740f1a83e4f@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Upcoming tech and AI events
 LOCATION:Canggu
@@ -654,12 +471,12 @@ DTEND:20261209T070000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:049c1b8638a454e5a2e3efc0feb05112c53e88ce@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:2
+DTSTAMP:20261209T025707Z
+SEQUENCE:3
 SUMMARY:AI Agents for Small Business - Free AI Credits
 LOCATION:AT 06 ( Dine | Coworking | Gym | Wellness | Events | Catering ) TR
  AIN AT SIX\, Canggu
-DESCRIPTION:6 going · Spending too much time on repetitive tasks in your b
+DESCRIPTION:9 going · Spending too much time on repetitive tasks in your b
  usiness? Join us for a hands-on session exploring how AI agents can help s
  mall businesses...\n\nMore info: https://balisquad.com/event/at-06-LjyBRo\
  n\nPlease verify with the organizer before attending.
@@ -669,8 +486,23 @@ DTSTART:20261209T060000Z
 DTEND:20261209T100000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:36c49128bfda9a1447effff8391e34fe00a4a4dd@lewagon-calendar
+DTSTAMP:20261209T025707Z
+SEQUENCE:0
+SUMMARY:Events in Canggu
+LOCATION:Canggu
+DESCRIPTION:Find public events in Canggu\, Bali. Sports\, social\, wellness
+ \, tech and AI\, and community meetups — browse and RSVP on BaliSquad.\n
+ \nMore info: https://balisquad.com/event/in/canggu\n\nPlease verify with t
+ he organizer before attending.
+URL:https://balisquad.com/event/in/canggu
+STATUS:CANCELLED
+DTSTART:20261209T060000Z
+DTEND:20261209T070000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:eebf486f2e569b3fb8e9ec219fe83631f331fcd1@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:AI Agents for Small Business
 LOCATION:AT 06 TRAIN AT SIX\, Batu Bolong
@@ -688,8 +520,23 @@ DTSTART:20261209T060000Z
 DTEND:20261209T100000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:5a358c0aca676df3b8130282dd010a67d77717d2@lewagon-calendar
+DTSTAMP:20261209T025707Z
+SEQUENCE:0
+SUMMARY:Upcoming social events
+LOCATION:Canggu
+DESCRIPTION:See upcoming social events in Bali\, with dates\, areas\, and w
+ hich ones are free. RSVP on BaliSquad.\n\nMore info: https://balisquad.com
+ /event/category/social\n\nPlease verify with the organizer before attendin
+ g.
+URL:https://balisquad.com/event/category/social
+STATUS:CONFIRMED
+DTSTART:20261209T090000Z
+DTEND:20261209T100000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:24887364c15e617d90a845b69d970c10ae0d5402@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Upcoming gaming events
 LOCATION:Kerobokan
@@ -703,8 +550,23 @@ DTSTART:20261209T090000Z
 DTEND:20261209T100000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:2a222fe7659f5bc89dbde2ab6595bd00b5977fe0@lewagon-calendar
+DTSTAMP:20261209T025707Z
+SEQUENCE:0
+SUMMARY:Upcoming business and startup events
+LOCATION:Others
+DESCRIPTION:See upcoming business and startup events in Bali\, with dates\,
+  areas\, and which ones are free. RSVP on BaliSquad.\n\nMore info: https:/
+ /balisquad.com/event/category/business\n\nPlease verify with the organizer
+  before attending.
+URL:https://balisquad.com/event/category/business
+STATUS:CONFIRMED
+DTSTART:20261209T090000Z
+DTEND:20261209T100000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:e17e8069761778d621ee303ba6c7acbf2caf7f24@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Downtime Cafe - Boardgames
 LOCATION:Downtime Cafe\, Kerobokan
@@ -719,7 +581,7 @@ DTEND:20261209T140000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:b473716d41fe737333955efd5c824382657c76c6@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:1
 SUMMARY:Speed Networking
 LOCATION:Tribal Bali Coworking Hostel\, Canggu
@@ -734,7 +596,7 @@ DTEND:20261209T100000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:64c14b3fdb8f24cb05381d63c6deec21fe4b2be0@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Living Authentically: From People-Pleasing to Heart-Centred Boundar
  ies
@@ -750,7 +612,7 @@ DTEND:20261209T101500Z
 END:VEVENT
 BEGIN:VEVENT
 UID:70f8ed8ae4d3bb9c9c29e5a2afe3bbeb592d14ff@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Events in Kerobokan
 LOCATION:Kerobokan
@@ -765,7 +627,7 @@ DTEND:20261209T100000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:1cf2a29ad0447f6fe40679d2aacf2f44af94f320@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Upcoming board game events
 LOCATION:Kerobokan
@@ -780,11 +642,11 @@ DTEND:20261209T100000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2830d1124ea8d32a81c6d794e9b907ee3ef2aabf@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
+DTSTAMP:20261209T025707Z
+SEQUENCE:1
 SUMMARY:Weekly Board Game Night
 LOCATION:Little Brew Bali\, Others
-DESCRIPTION:4 going · Step into a world of excitement\, connections and fu
+DESCRIPTION:5 going · Step into a world of excitement\, connections and fu
  n with this weekly Board Game Night! 🎲🎲 Join us for an evening of fr
  iendly competition an...\n\nMore info: https://balisquad.com/event/loko-co
  mmunity-1-RO-py8\n\nPlease verify with the organizer before attending.
@@ -795,7 +657,7 @@ DTEND:20261209T103000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:47398808bd2a9b336f7b085b9c351a323d6d91c1@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Karaoke Night
 LOCATION:No Jl. Melasti No.1\, Seminyak
@@ -811,11 +673,11 @@ DTEND:20261209T140000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:471ecb049c6b2d1b9e629b55bbeaf9c39f3ea6e8@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:2
+DTSTAMP:20261209T025707Z
+SEQUENCE:3
 SUMMARY:How I AI #23: Free AI Meetup in Canggu\, Bali
 LOCATION:Seoul Soul Project\, Canggu
-DESCRIPTION:6 going · Free weekly AI meetup for founders and builders in C
+DESCRIPTION:7 going · Free weekly AI meetup for founders and builders in C
  anggu\, Bali\, hosted by Seoul Soul Project and moderated by Bali Startup 
  & Tech (BSTC). Wed...\n\nMore info: https://balisquad.com/event/bali-start
  up-tech-community-jvc55O\n\nPlease verify with the organizer before attend
@@ -827,7 +689,7 @@ DTEND:20261209T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:328f763215eb3bf529a587e9f89724b1ecdea1fa@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Events in Seminyak
 LOCATION:Seminyak
@@ -841,25 +703,8 @@ DTSTART:20261209T100000Z
 DTEND:20261209T110000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:a49c6acb7e347c5f380137fb7e225b226f48f0f6@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:1
-SUMMARY:How I AI #23: Free AI Meetup in Canggu\, Bali
-LOCATION:Seoul Soul Project\, 80361\, Jl. Canggu Padang Linjong No.61\, Can
- ggu\, Kuta Utara\, Badung Regency\, Bali 80361\, canggu
-DESCRIPTION:Free weekly AI meetup for founders and builders in Canggu\, Bal
- i\, hosted by Seoul Soul Project and moderated by Bali Startup & Tech (BST
- C). Wed 9 Dec\, 6 to 9pm.\n\n**Bali's la\n\nMore info: https://www.meetup.
- com/bali-start-ups-tech-community/events/317409490/\n\nPlease verify with 
- the organizer before attending.
-URL:https://www.meetup.com/bali-start-ups-tech-community/events/317409490/
-STATUS:CONFIRMED
-DTSTART:20261209T100000Z
-DTEND:20261209T110000Z
-END:VEVENT
-BEGIN:VEVENT
 UID:37cf18c507e5a4e86d7879b4f3c33179e8eaa32a@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:1
 SUMMARY:How I AI #23
 LOCATION:Seoul Soul Project\, Canggu
@@ -875,9 +720,26 @@ DTSTART:20261209T100000Z
 DTEND:20261209T130000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:a49c6acb7e347c5f380137fb7e225b226f48f0f6@lewagon-calendar
+DTSTAMP:20261209T025707Z
+SEQUENCE:1
+SUMMARY:How I AI #23: Free AI Meetup in Canggu\, Bali
+LOCATION:Seoul Soul Project\, 80361\, Jl. Canggu Padang Linjong No.61\, Can
+ ggu\, Kuta Utara\, Badung Regency\, Bali 80361\, canggu
+DESCRIPTION:Free weekly AI meetup for founders and builders in Canggu\, Bal
+ i\, hosted by Seoul Soul Project and moderated by Bali Startup & Tech (BST
+ C). Wed 9 Dec\, 6 to 9pm.\n\n**Bali's la\n\nMore info: https://www.meetup.
+ com/bali-start-ups-tech-community/events/317409490/\n\nPlease verify with 
+ the organizer before attending.
+URL:https://www.meetup.com/bali-start-ups-tech-community/events/317409490/
+STATUS:CONFIRMED
+DTSTART:20261209T100000Z
+DTEND:20261209T110000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:9e7794b665186655f5dbe28120f856eabdf1a5f9@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
+DTSTAMP:20261209T025707Z
+SEQUENCE:1
 SUMMARY:Weekly Board Game Night
 LOCATION:Mata Berawa\, Canggu
 DESCRIPTION:1 going · Step into a world of excitement\, connections and fu
@@ -885,17 +747,17 @@ DESCRIPTION:1 going · Step into a world of excitement\, connections and fu
  iendly competition an...\n\nMore info: https://balisquad.com/event/loko-co
  mmunity-1-RO-py8\n\nPlease verify with the organizer before attending.
 URL:https://balisquad.com/event/loko-community-1-RO-py8
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 DTSTART:20261209T100000Z
 DTEND:20261209T150000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:61d23e42a79b74494240e7b64d360d0480356f68@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
+DTSTAMP:20261209T025707Z
+SEQUENCE:1
 SUMMARY:HOW TO BUILD A PROFITABLE PERSONAL BRAND
 LOCATION:Mama Bali Rooftop & Restaurant\, Canggu
-DESCRIPTION:1 going · HOW TO BUILD A PROFITABLE PERSONAL BRAND Bali Founde
+DESCRIPTION:2 going · HOW TO BUILD A PROFITABLE PERSONAL BRAND Bali Founde
  rs & Entrepreneurs Roundtable Your Brand. Your Story. Your Influence. You'
  re building a bu...\n\nMore info: https://balisquad.com/event/aspire-consu
  lting-services-thJMUa\n\nPlease verify with the organizer before attending
@@ -906,8 +768,23 @@ DTSTART:20261209T103000Z
 DTEND:20261209T130000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:4064b85abf14650fff355f7727c2fc415c213141@lewagon-calendar
+DTSTAMP:20261209T025707Z
+SEQUENCE:0
+SUMMARY:Upcoming sports events
+LOCATION:Canggu
+DESCRIPTION:See upcoming sports events in Bali\, with dates\, areas\, and w
+ hich ones are free. RSVP on BaliSquad.\n\nMore info: https://balisquad.com
+ /event/category/sports\n\nPlease verify with the organizer before attendin
+ g.
+URL:https://balisquad.com/event/category/sports
+STATUS:CONFIRMED
+DTSTART:20261209T110000Z
+DTEND:20261209T120000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:1b63f9a24e4eb09ed6b055156a2bdaa7b6376386@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Badminton Wendesday 1900
 LOCATION:Karmayoga Badminton Center\, Canggu
@@ -922,7 +799,7 @@ DTEND:20261209T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2a4cb05c34a286ab53ed33c8c9422542cbf1b9db@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:LinkedIn Growth Mastermind
 LOCATION:B Work Bali\, Jl. Nelayan No.9C\, Canggu\, Kec. Kuta Utara\, Kabup
@@ -938,8 +815,22 @@ DTSTART:20261209T110000Z
 DTEND:20261209T120000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:20c4597c89aca7abfc880623aa42f8d00e6ebc0b@lewagon-calendar
+DTSTAMP:20261209T025707Z
+SEQUENCE:0
+SUMMARY:Upcoming parties
+LOCATION:Kerobokan
+DESCRIPTION:See upcoming parties in Bali\, with dates\, areas\, and which o
+ nes are free. RSVP on BaliSquad.\n\nMore info: https://balisquad.com/event
+ /category/party\n\nPlease verify with the organizer before attending.
+URL:https://balisquad.com/event/category/party
+STATUS:CANCELLED
+DTSTART:20261209T153000Z
+DTEND:20261209T163000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:9332c2b0853cb8939621fa16048b254fd766c1f3@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Terminus Hard Techno Bali
 LOCATION:Gate 88\, Kerobokan
@@ -953,7 +844,7 @@ DTEND:20261209T203000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:a93fcd0d940fd7412dd26784eb40e1aa2fd4b779@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Wednesday Hard Techno at Terminus bali
 LOCATION:G88 coworking\, kerobokan kelod\, kuta utara \, badung\,bali\, 8°
@@ -971,7 +862,7 @@ DTEND:20261209T190000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:3f4be4fe430415a021ee9ecb2280727d63ac103b@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:1
 SUMMARY:Thursday Badminton
 LOCATION:Bali Jimbaran Badminton Arena
@@ -985,8 +876,23 @@ DTSTART:20261210T000000Z
 DTEND:20261210T010000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:ea2621499afd7bb98e34c1a9edfc4a789c20e2fc@lewagon-calendar
+DTSTAMP:20261209T025707Z
+SEQUENCE:0
+SUMMARY:Events in Jimbaran
+LOCATION:Jimbaran
+DESCRIPTION:Find public events in Jimbaran\, Bali. Sports\, social\, wellne
+ ss\, tech and AI\, and community meetups — browse and RSVP on BaliSquad.
+ \n\nMore info: https://balisquad.com/event/in/jimbaran\n\nPlease verify wi
+ th the organizer before attending.
+URL:https://balisquad.com/event/in/jimbaran
+STATUS:CONFIRMED
+DTSTART:20261210T000000Z
+DTEND:20261210T010000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:1fb606a9c98917dec5874e2217fe291047dd9741@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Build Your First AI Agent\, Coworking\, Canggu
 LOCATION:Lush Kitchen - all day Cafe & Grill. Healthy Food\, Canggu
@@ -1001,7 +907,7 @@ DTEND:20261210T040000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d39950bf4c512d7943364c1c3f84051e6bd4edf6@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Build Your First AI Agent
 LOCATION:Lush Kitchen - all day Cafe & Grill. Healthy Food\, Canggu
@@ -1019,7 +925,7 @@ DTEND:20261210T040000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:c46123cf70d4991204eba06c19834124c9c1b5fd@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:The Impact Lunch
 LOCATION:Livit Hub - Coworking Space\, Sanur
@@ -1034,7 +940,7 @@ DTEND:20261210T053000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:b3cb0e4b00b9626633fbeb03df0c7c51e1b8d55c@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Events in Sanur
 LOCATION:Sanur
@@ -1049,11 +955,11 @@ DTEND:20261210T053000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:dadc68c62a85fcb65962ccf9d011f3d1f1ee2dd2@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:1
+DTSTAMP:20261209T025707Z
+SEQUENCE:2
 SUMMARY:Intermediate Indonesian Language Class
 LOCATION:BukitHub Coworking ( 24x7 )\, Uluwatu
-DESCRIPTION:4 going · Living in Bali and ready to take your Bahasa Indones
+DESCRIPTION:5 going · Living in Bali and ready to take your Bahasa Indones
  ia to the next level? Join our Advanced Indonesian Language Class \, A dyn
  amic session desi...\n\nMore info: https://balisquad.com/event/bukithub-co
  working-C7D_RA\n\nPlease verify with the organizer before attending.
@@ -1063,8 +969,23 @@ DTSTART:20261210T050000Z
 DTEND:20261210T060000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:3ac7bfd6108d3f445e70f7fc19d94f7227686c93@lewagon-calendar
+DTSTAMP:20261209T025707Z
+SEQUENCE:0
+SUMMARY:Events in Uluwatu
+LOCATION:Uluwatu
+DESCRIPTION:Find public events in Uluwatu\, Bali. Sports\, social\, wellnes
+ s\, tech and AI\, and community meetups — browse and RSVP on BaliSquad.\
+ n\nMore info: https://balisquad.com/event/in/uluwatu\n\nPlease verify with
+  the organizer before attending.
+URL:https://balisquad.com/event/in/uluwatu
+STATUS:CANCELLED
+DTSTART:20261210T050000Z
+DTEND:20261210T060000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:40521771f4c43c51537777388affafeaf5fa1926@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:1
 SUMMARY:Coffee Social Mixer #6
 LOCATION:Pulau Artisan Chocolate\, Uluwatu
@@ -1079,7 +1000,7 @@ DTEND:20261210T073000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:c6e742b103c4e67fa4df060c70bf7086d62031ce@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Bahasa Indonesia for Beginner
 LOCATION:Inklusiv Warung\, Canggu
@@ -1094,7 +1015,7 @@ DTEND:20261210T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:fdf74ac9275d294e726c95874efa310045d1877e@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Digital Literacy Circle
 LOCATION:Rumah Muntir\, Sanur
@@ -1114,7 +1035,7 @@ DTEND:20261210T100000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:a8f56b83ea0b7abe3931b6e87ca284e1693a7a90@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:#HumanOS: Why Perks Can't Fix Structural Friction
 LOCATION:Livit Hub - Coworking Space\, Sanur
@@ -1129,7 +1050,7 @@ DTEND:20261210T093000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:b7cb7de07b8532edcb68994fb4d5f56ddc2206df@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:1
 SUMMARY:Tribal Talks: Delegate More to Claude
 LOCATION:Tribal Bali Coworking Hostel\, Canggu
@@ -1144,7 +1065,7 @@ DTEND:20261210T100000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2089ff87f377c00bf2ab6a9322c3bb9d3ba95689@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:1
 SUMMARY:Tribal Talks
 LOCATION:Tribal Coworking Hostel\, Pererenan
@@ -1162,11 +1083,11 @@ DTEND:20261210T100000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d0805b4974da8d2fbd64634d21dfa6258b626e82@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
+DTSTAMP:20261209T025707Z
+SEQUENCE:1
 SUMMARY:💔 SITUATIONSHIPS: WTF?!
 LOCATION:Padi Restaurant and Bar\, Canggu
-DESCRIPTION:2 going · Love Talk is back: Season 2 Honest conversations abo
+DESCRIPTION:3 going · Love Talk is back: Season 2 Honest conversations abo
  ut love across cultures. Men & women welcome 🗓️ Thursday\, 10 Dec · 
  17:30–18:30 📍 Padi\, C...\n\nMore info: https://balisquad.com/event/l
  oko-community-1-Ws3Wbr\n\nPlease verify with the organizer before attendin
@@ -1178,7 +1099,7 @@ DTEND:20261210T103000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:757b4c529c2ae89df86f1e40c0b3b0b41df213e1@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Bali digital people! Lightning talks!
 LOCATION:Luminary\, Jl. Sunset Road No.198A\, Kabupaten Badung
@@ -1196,11 +1117,11 @@ DTEND:20261210T110000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:eec16076c18f2f0e09df8db8b714d42489ac9d0f@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:2
+DTSTAMP:20261209T025707Z
+SEQUENCE:3
 SUMMARY:Bali Startup and Tech Networking Drinks & Dinner - Canggu #40
 LOCATION:Yema Kitchen\, Canggu
-DESCRIPTION:4 going · Free networking dinner for founders\, builders and r
+DESCRIPTION:6 going · Free networking dinner for founders\, builders and r
  emote workers in Canggu. Thu 10 Dec\, 6:30pm at Yema Kitchen. New faces we
  lcome\, no pitches....\n\nMore info: https://balisquad.com/event/bali-star
  tup-tech-community-OmyQoo\n\nPlease verify with the organizer before atten
@@ -1212,11 +1133,11 @@ DTEND:20261210T140000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:caf822dc4190031efbe67e7d45332f8aaee44304@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:1
+DTSTAMP:20261209T025707Z
+SEQUENCE:2
 SUMMARY:Build your own AI agent team · Founder Evening at Argil
 LOCATION:Argil Coworking Space\, Canggu
-DESCRIPTION:6 going · You run a business in Bali and there's one task that
+DESCRIPTION:5 going · You run a business in Bali and there's one task that
   eats your week. Bring it\, and leave with your first AI agent running it:
   the start of you...\n\nMore info: https://balisquad.com/event/joanna-rubi
  n-UYth_m\n\nPlease verify with the organizer before attending.
@@ -1227,7 +1148,7 @@ DTEND:20261210T123000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:624036a8d226199807bc7c88d2f88c334a88bad4@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:2
 SUMMARY:Bali Startup and Tech Networking Drinks & Dinner - Canggu #40
 LOCATION:Yema Kitchen\, Jl. Tanah Barak No.31\, Kabupaten Badung
@@ -1243,7 +1164,7 @@ DTEND:20261210T113000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2965efcf8af13642ee49b023832be923aa99097f@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Bali Startup and Tech Networking Drinks & Dinner
 LOCATION:Yema Kitchen\, Batu Bolong
@@ -1262,7 +1183,7 @@ DTEND:20261210T140000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2fbeda447ecfdc8f7c741f0799d6f5ce9d15e864@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Build Your Own AI Agent Team
 LOCATION:Argil\, Pererenan
@@ -1281,7 +1202,7 @@ DTEND:20261210T123000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:dc23a895605413f2ee6d3ec595ea89f62cbcb406@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:TRIVIA NIGHT CANGGU 🧠🏆
 LOCATION:Tiny Nights\, Canggu
@@ -1296,7 +1217,7 @@ DTEND:20261210T133000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:7545c010d9a33e5e8e1e62de051bd1150ac0c00e@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Badminton Thursday 3C2H (Mini Tournament)
 LOCATION:Lining Badminton Hall\, Jimbaran
@@ -1311,7 +1232,7 @@ DTEND:20261210T140000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:b45d73eb1ec27a45ae449978961735b6609d6d79@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:🍻 Less Scrolling\, More Pool — Thursday Night at The Melting P
  ot!
@@ -1327,7 +1248,7 @@ DTEND:20261210T140000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ba250dd7bcd4bf835cb18d33ff9866ce31a240d6@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Events in Ubud
 LOCATION:Ubud
@@ -1342,8 +1263,8 @@ DTEND:20261210T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:6ae75feeae3d823a4b03cc1c59368ce156b5c68b@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:1
+DTSTAMP:20261209T025707Z
+SEQUENCE:2
 SUMMARY:Badminton Thursday 3C2H
 LOCATION:Lining Badminton Hall\, Jimbaran
 DESCRIPTION:3 going · Come Join us for perfect mix of fun\, fitness\, and 
@@ -1351,13 +1272,13 @@ DESCRIPTION:3 going · Come Join us for perfect mix of fun\, fitness\, and
  e : Lining Badminton Hall\, Ji...\n\nMore info: https://balisquad.com/even
  t/mei-QO8Kn-\n\nPlease verify with the organizer before attending.
 URL:https://balisquad.com/event/mei-QO8Kn-
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 DTSTART:20261210T120000Z
 DTEND:20261210T140000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:f11a33888347b739418b60fb47755278252272db@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Bali Startup and Tech Networking Drinks & Dinner - Canggu #40
 LOCATION:Yema Kitchen
@@ -1374,7 +1295,7 @@ DTEND:20261210T150000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:650d7a24d0f3a0de879ba03462c62a335004e31a@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:An Evening of Purpose & Possibility
 LOCATION:Sofitel Bali Nusa Dua Beach Resort
@@ -1401,7 +1322,7 @@ DTEND;VALUE=DATE:20261212
 END:VEVENT
 BEGIN:VEVENT
 UID:906d103b09686e47ff8cf6510ee72e9ffb4b3e75@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Bali Remote Tribe : Coworking Day
 LOCATION:AT 06 ( Dine | Coworking | Gym | Wellness | Events | Catering ) TR
@@ -1417,7 +1338,7 @@ DTEND:20261211T050000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:58c6d88800ef3ee4f915b553a1782324424442cc@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Bitcoin for Beginners
 LOCATION:Bitcoin House Bali
@@ -1434,7 +1355,7 @@ DTEND:20261211T100000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:e0cbae31e5a39abbcaad092ce9dc78a93f14c2e3@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Bitcoin for Beginners Workshop Bali
 LOCATION:Bitcoin House Bali\, Jalan Kayu Manis Kec. Kuta Utara\, Canggu\, B
@@ -1451,7 +1372,7 @@ DTEND:20261211T100000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:de90cc1606036634001049441fff5aca6d58c5af@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Bitcoin for Beginners
 LOCATION:Bitcoin House\, Canggu
@@ -1474,7 +1395,7 @@ DTEND:20261211T100000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:961597fdc259af0d7f94698a8f24d27ed6126a5c@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Beach Volleyball Social Games
 LOCATION:Bali Volleyball Academy (BVA)\, Kuta
@@ -1490,7 +1411,7 @@ DTEND:20261211T110000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:38a7343aa1aecd162b1279818548e015e7cbd29e@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:1
 SUMMARY:Friday Social: Board Games - Healthy Tribe
 LOCATION:Healthy Tribes\, Uluwatu
@@ -1505,7 +1426,7 @@ DTEND:20261211T150000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:c8324b726ff40436209fcae4789b150690db4f8c@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:GILA GAMES S1E01 🎲
 LOCATION:Padi Restaurant and Bar\, Canggu
@@ -1520,7 +1441,7 @@ DTEND:20261211T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:4e33ea5c460e74287f1eb8626da076044aaba42a@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Events in Kuta
 LOCATION:Kuta
@@ -1535,7 +1456,7 @@ DTEND:20261211T110000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d721a0aa169bae4211f8f68d53a2e615bab2a297@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Oliverra Tables Series × Teja Uluwatu
 LOCATION:Oliverra Clifftop Restaurant & Bar\, Jl. Melasti Banjar Kelod\, Un
@@ -1556,7 +1477,7 @@ DTEND:20261211T140000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ad22220e2830482c492e5483fee18054b7c12526@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:THE LONGEST NIGHT: BWork Christmas Dinner & Party
 LOCATION:B Work Bali\, Jl. Nelayan No.9C\, Canggu\, Kec. Kuta Utara\, Kabup
@@ -1573,7 +1494,7 @@ DTEND:20261211T150000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:a39d2c07dad39d4cb2739a70ec5b2292be628fa5@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Circa Fridays - Luigis x SAY LESS
 LOCATION:Luigi's Hot Pizza Canggu
@@ -1588,7 +1509,7 @@ DTEND:20261211T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:989bfc0b09f8642a39e299ed826b137f5c7814dd@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Live at Klymax: OFFSCRIPT
 LOCATION:Klymax\, Seminyak
@@ -1603,7 +1524,7 @@ DTEND:20261211T190000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:03286e7a15f12f1415bb16e9309d3640bc91a232@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:HAFLA: Bali Meets Beirut 🇱🇧
 LOCATION:Ozzy Hookah Lounge\, Kuta
@@ -1618,7 +1539,7 @@ DTEND:20261211T180000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:9ec3b060c9d0b732bc18ac9caa219d2c0f213462@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:1
 SUMMARY:ProEd Nuanu Christmas Market 2026
 LOCATION:ProEd Global School Nuanu Campus
@@ -1647,7 +1568,7 @@ DTEND;VALUE=DATE:20261213
 END:VEVENT
 BEGIN:VEVENT
 UID:7b867e7d457fc4d9a977dc6058e28dc97a46a855@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Padma Musical Series: George Harliono & Hera Hyesang Park
 LOCATION:Padma Resort Legian
@@ -1681,7 +1602,7 @@ DTEND;VALUE=DATE:20261213
 END:VEVENT
 BEGIN:VEVENT
 UID:ae08eabd900175cee1236b020a39284d41c4324d@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:1
 SUMMARY:Pre-Order Bali Squad Jersey Batch 2
 LOCATION:BukitHub Coworking ( 24x7 )\, Uluwatu
@@ -1696,7 +1617,7 @@ DTEND:20261212T000000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:fe6366b6b5f705eb437f3556e02c1c3162bbb4b9@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Plant & Release: Baby Turtle Release\, Kayaking & Mangrove Planting
 LOCATION:Denpasar\, Center\, Denpasar
@@ -1714,7 +1635,7 @@ DTEND:20261212T020000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:7a7ff40a2795e4ecfef7e1f310fbe242b41a7c26@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Wellness Day
 LOCATION:BWork\, Uluwatu
@@ -1730,8 +1651,24 @@ DTSTART:20261212T010000Z
 DTEND:20261212T030000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:6211881fe60d6d46a8ca50f8973f40f12e7207f9@lewagon-calendar
+DTSTAMP:20261209T025707Z
+SEQUENCE:0
+SUMMARY:Coffee Talk! Let's Talk About.... : Your Business Challenges! #13
+LOCATION:Bali Beans Coffee & Co\, Kerobokan
+DESCRIPTION:1 going · Coffee Talk! Let’s Talk About… Your Business Cha
+ llenges #13 Indonesia is growing. Is your business? With 2027 just around 
+ the corner\, entrepre...\n\nMore info: https://balisquad.com/event/aspire-
+ consulting-services-G1IOnp\n\nPlease verify with the organizer before atte
+ nding.
+URL:https://balisquad.com/event/aspire-consulting-services-G1IOnp
+STATUS:CONFIRMED
+DTSTART:20261212T033000Z
+DTEND:20261212T050000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:1c8fd1c3ad6b23d2a88e186f0c612b554577f7b3@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:🏸 Smash & Chill: Fun Badminton Session
 LOCATION:Karmayoga Badminton Center\, Canggu
@@ -1746,7 +1683,7 @@ DTEND:20261212T060000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:6c059442b6c9d369698dc9bb44b883b6e8cbac2e@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Upcoming art events
 LOCATION:Canggu
@@ -1760,15 +1697,15 @@ DTEND:20261212T070000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:3f36e224387dd634fd190e25fc19afecc2be3072@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
+DTSTAMP:20261209T025707Z
+SEQUENCE:1
 SUMMARY:Bookmark Embroidery Workshop
 LOCATION:Ruby Space Bali\, Canggu
-DESCRIPTION:1 going · 🧵✨ A little thread\, a little creativity\, and 
- a whole lot of love! Join us for our Bookmark Embroidery Workshop and crea
- te your very own handm...\n\nMore info: https://balisquad.com/event/rvaras
- a-art-workshop-qM5SSb\n\nPlease verify with the organizer before attending
- .
+DESCRIPTION:🧵✨ A little thread\, a little creativity\, and a whole lot
+  of love! Join us for our Bookmark Embroidery Workshop and create your ver
+ y own handmade bookmark....\n\nMore info: https://balisquad.com/event/rvar
+ asa-art-workshop-qM5SSb\n\nPlease verify with the organizer before attendi
+ ng.
 URL:https://balisquad.com/event/rvarasa-art-workshop-qM5SSb
 STATUS:CONFIRMED
 DTSTART:20261212T060000Z
@@ -1776,7 +1713,7 @@ DTEND:20261212T080000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d92d9665943734db494a253e62d6ceb64c194cc3@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Aperol Saturdays at Naya
 LOCATION:Naya Uluwatu
@@ -1791,7 +1728,7 @@ DTEND:20261212T110000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2c94e065d5375ae3dbeb75425a94947e17a63463@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Offline Sunday - Ubud
 LOCATION:BaliHoneymoon.com\, Ubud
@@ -1807,7 +1744,7 @@ DTEND:20261212T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:88379a05ca1e91ce33dcf148845da22e7b6d387b@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Let's Give Back to Bali: Afternoon Activities with Our Empower Kids
 LOCATION:Happiness Foundation - Donation Drop\, Uluwatu
@@ -1822,7 +1759,7 @@ DTEND:20261212T093000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:5c76f9b7c3fd89e22f3af20537e3570a636b86cc@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:SECRET COMEDY NIGHT IN SEMINYAK
 LOCATION:Huge Restaurant\, Kuta
@@ -1837,7 +1774,7 @@ DTEND:20261212T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:e09a65f50c34601ed143a802bc2f936885686285@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Saturday Night Live Saxophone
 LOCATION:Teraskota Coffee & Eatery - Jimbaran
@@ -1852,7 +1789,7 @@ DTEND:20261212T143000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:865f0b9c2043e29df696ddb51cae9716b279ef32@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Travelers Meetup Party
 LOCATION:Little Havana Canggu\, Jl. Pantai Batu Bolong No.8\, Canggu\, Kec.
@@ -1869,7 +1806,7 @@ DTEND:20261212T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:e9877231aa4f564b6ef7d3488347a2673714b13d@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:ARUS BALI | SATURDAY SHOWCASE At The Ocean Deck
 LOCATION:Ulu Cliffhouse\, Uluwatu
@@ -1884,7 +1821,7 @@ DTEND:20261212T180000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2eaf032a194a3b6bca3a9e85a70eb31ab93b419a@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Terminus Hard Techno Ravers
 LOCATION:Kerobokan
@@ -1898,7 +1835,7 @@ DTEND:20261212T203000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2185ec87e39995a97b1aecb306bc9a4aea5cdb01@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:The Northern Permaculture & Cocoa Trail
 LOCATION:RAGAM - Bagi Bagi Nasi (Ragam Community Kitchen)\, Jl. Merta Agung
@@ -1918,7 +1855,7 @@ DTEND:20261213T003000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:c905a80f9129c9820183e6f14d18872922963931@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Amarta Sunday Market by the Sea
 LOCATION:Amarta Beach Retreat\, Banjar Pasut\, Tibubiu\, Kerambitan\, Taban
@@ -1938,8 +1875,8 @@ DTEND:20270107T110000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bcddc9664435e1168fa12c64ca50d4b0dadae95d@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
+DTSTAMP:20261209T025707Z
+SEQUENCE:1
 SUMMARY:THE FIRST SUNDAY MARKET IN TABANAN IS HERE!
 LOCATION:Amarta Beach Retreat\, Banjar Pasut\, Tibubiu\, Kerambitan\, Taban
  an Regency\, Bali 82161
@@ -1953,13 +1890,29 @@ DESCRIPTION:Introducing Amarta Sunday Market by the Sea a weekly beachfront
  is-here/\n\nPlease verify with the organizer before attending.
 URL:https://thehoneycombers.com/bali/event/the-first-sunday-market-in-taban
  an-is-here/
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 DTSTART:20261213T000000Z
 DTEND:20261213T110000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:827ee19373f0edf80773d8f233f95acb4b1a3546@lewagon-calendar
+DTSTAMP:20261209T025707Z
+SEQUENCE:0
+SUMMARY:Basic Weaving Workshop
+LOCATION:Jiwa Community Garden\, Canggu
+DESCRIPTION:1 going · Take a breath\, take your needle and threads\, and w
+ eave 🧵 Join Sarita from Petang Hari\, an Indonesian textile and multidi
+ sciplinary artist who...\n\nMore info: https://balisquad.com/event/jiwa-co
+ mmunity-garden-C_TCW4\n\nPlease verify with the organizer before attending
+ .
+URL:https://balisquad.com/event/jiwa-community-garden-C_TCW4
+STATUS:CONFIRMED
+DTSTART:20261213T020000Z
+DTEND:20261213T040000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:4a3a355b2f906bd5042251960c34f8d2cbc42291@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:🍻 Bali Crew\, Who's Ready for a Sunday Full of Chili & Live Musi
  c? 🌶️
@@ -1974,8 +1927,38 @@ DTSTART:20261213T050000Z
 DTEND:20261213T080000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:339d4f6b8b391eba9cb6bca3f15dc29243a2fa65@lewagon-calendar
+DTSTAMP:20261209T025707Z
+SEQUENCE:0
+SUMMARY:Hiphop Night at Vault
+LOCATION:Canggu
+DESCRIPTION:1 going · FREE ENTRY! 🔥 Mention WE WILL PARTY at the door. 
+ Men: 40 spots only Ladies: Unlimited Until 11:30 PM 21+ | Physical ID requ
+ ired\n\nMore info: https://balisquad.com/event/willuam-kurniawan-c7NvxD\n\
+ nPlease verify with the organizer before attending.
+URL:https://balisquad.com/event/willuam-kurniawan-c7NvxD
+STATUS:CANCELLED
+DTSTART:20261213T051625Z
+DTEND:20261213T190000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f69b9ecb068e4f4055fed9046727491dcf1add10@lewagon-calendar
+DTSTAMP:20261209T025707Z
+SEQUENCE:0
+SUMMARY:Bali AI Alliance: Coffee & Connections in Canggu
+LOCATION:Cinta Berawa\, Canggu
+DESCRIPTION:1 going · Meet the people building with AI in Bali. Join us fo
+ r a relaxed Sunday afternoon at Cinta Berawa in Canggu. Whether you’re b
+ uilding a product\,...\n\nMore info: https://balisquad.com/event/bali-ai-a
+ lliance-pDCEkz\n\nPlease verify with the organizer before attending.
+URL:https://balisquad.com/event/bali-ai-alliance-pDCEkz
+STATUS:CONFIRMED
+DTSTART:20261213T080000Z
+DTEND:20261213T100000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:380dcd8588670adc09d299a628b0025016296098@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Sunday Club Special "Bali Motionz Society 2nd Anniversary"
 LOCATION:Sunset Beach Bali\, Jl. Camplung Tanduk No.99\, Seminyak\, Kec. Ku
@@ -1996,7 +1979,7 @@ DTEND:20261213T140000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:4eee1f65b934d4f36ab8ddc887602adb7173d9ab@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:1
 SUMMARY:Bali AI Alliance
 LOCATION:Cinta\, Berawa
@@ -2014,7 +1997,7 @@ DTEND:20261213T100000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:50e6b058e2836e9d98b8748621c67de95c56cb59@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Gianyar Web3 Society December Meetup
 LOCATION:Bali United Cafe\, Ubud
@@ -2032,7 +2015,7 @@ DTEND:20261213T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d82cf3e437e9117087000f7c9af30c14969a4ced@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:AI Agentic Trading – Bitcoin & AI Meetup
 LOCATION:Bitcoin House Bali
@@ -2051,7 +2034,7 @@ DTEND:20261213T100000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:3a54eb3dc80f87a02e915eb4698fbb456e17f7ec@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:AI Agentic Trading
 LOCATION:Bitcoin House\, Canggu
@@ -2069,9 +2052,40 @@ DTSTART:20261213T090000Z
 DTEND:20261213T110000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:9361f0ff05219005baa8631d01b1805eb4da5b76@lewagon-calendar
+DTSTAMP:20261209T025707Z
+SEQUENCE:0
+SUMMARY:Bali Board Games - Social\, deductive\, strategic\, and party games
+  for all!
+LOCATION:Joon Canggu
+DESCRIPTION:1 going · 🎲 Board Game Night – Everyone’s Invited! 🎲
+  New to board games? A seasoned strategist? Somewhere in between? Join us!
+  Join our friendly board...\n\nMore info: https://balisquad.com/event/joon
+ -canggu-4gdE_v\n\nPlease verify with the organizer before attending.
+URL:https://balisquad.com/event/joon-canggu-4gdE_v
+STATUS:CONFIRMED
+DTSTART:20261213T103000Z
+DTEND:20261213T143000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c7ed4ae2a55ce683665de2150409c60b0367e366@lewagon-calendar
+DTSTAMP:20261209T025707Z
+SEQUENCE:0
+SUMMARY:Sunday Night Live Accoustic
+LOCATION:Teraskota Coffee & Eatery - Jimbaran
+DESCRIPTION:2 going · End your weekend on a relaxing note with Sunday Nite
+  Live Acoustic at Teras Kota Coffee & Eatery! 🎶 Spend your Sunday eveni
+ ng enjoying live a...\n\nMore info: https://balisquad.com/event/mei-J6ExYy
+ \n\nPlease verify with the organizer before attending.
+URL:https://balisquad.com/event/mei-J6ExYy
+STATUS:CONFIRMED
+DTSTART:20261213T113000Z
+DTEND:20261213T143000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:c247a47b122a1ec2b8a4879b8f5cddb0947bdf93@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:1
+DTSTAMP:20261209T025707Z
+SEQUENCE:2
 SUMMARY:Welcome Drinks
 LOCATION:Tribal Bali Coworking Hostel\, Canggu
 DESCRIPTION:2 going · ​Meet. Connect. Feel at home. ​Every Monday\, we
@@ -2080,13 +2094,29 @@ DESCRIPTION:2 going · ​Meet. Connect. Feel at home. ​Every Monday\, we
  .com/event/tribal-bali-1-ZOr-zt\n\nPlease verify with the organizer before
   attending.
 URL:https://balisquad.com/event/tribal-bali-1-ZOr-zt
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 DTSTART:20261214T093000Z
 DTEND:20261214T103000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:97d92e233c96e17bd9783d595be2a9dca6a1f5e6@lewagon-calendar
+DTSTAMP:20261209T025707Z
+SEQUENCE:0
+SUMMARY:Bahasa Indonesia Course
+LOCATION:Tropical Nomad Space\, Tropical Nomad Coworking\, Jl. Subak Canggu
+  No.2\, Canggu
+DESCRIPTION:Bahasa Indonesia Course at Tropical Nomad Canggu (Tropical Noma
+ d Space) [Education] (Organizer: Tropical Nomad Coworking\, Canggu)\n\nMor
+ e info: https://tropicalnomad.id/events#2y0g3x30rk85bze\n\nPlease verify w
+ ith the organizer before attending.
+URL:https://tropicalnomad.id/events#2y0g3x30rk85bze
+STATUS:CONFIRMED
+DTSTART:20261215T080000Z
+DTEND:20261215T090000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:a4fca4231a5bcdc3e26aca675a08546427fa7acf@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:1
 SUMMARY:Tuesday Game Night at Hatch
 LOCATION:Hatch Uluwatu
@@ -2102,7 +2132,7 @@ DTEND:20261215T154500Z
 END:VEVENT
 BEGIN:VEVENT
 UID:8803220b7aa05aae1455e6e959f6c1bcd423d550@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:AI For Everyone with Harry Verity
 LOCATION:B Work Bali\, Jl. Nelayan No.9C\, Canggu\, Kec. Kuta Utara\, Kabup
@@ -2119,7 +2149,7 @@ DTEND:20261215T123000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:569e5e3c9d01cd3974e89b0ce7acf9e58dc319fb@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:AI for Everyone with Harry Verity
 LOCATION:B Work\, Canggu
@@ -2137,7 +2167,7 @@ DTEND:20261215T123000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:5376a5c51a147e54ea63d4a25f74fe2676bfd60a@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:EdTec
 LOCATION:ibis\, Kuta
@@ -2153,7 +2183,7 @@ DTEND:20261216T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:66e02cc507610fc8bf41cfcdce03ebce780b5859@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:BALI FOUNDERS: Startup Growth Mastermind
 LOCATION:B Work Bali\, Jl. Nelayan No.9C\, Canggu\, Kec. Kuta Utara\, Kabup
@@ -2170,7 +2200,7 @@ DTEND:20261216T120000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:df80a9bb3b752869c69fc45bae6914cb2de9bb8c@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:How I AI | Edition 24
 LOCATION:Seoul Soul Project
@@ -2186,7 +2216,7 @@ DTEND:20261216T140000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:adb835341bb8399163a889e8c9d1900630771e16@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:International Conference on Science & Technology
 LOCATION:ibis\, Kuta
@@ -2203,8 +2233,24 @@ DTSTART:20261217T010000Z
 DTEND:20261217T090000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:e4f323d7dad40f00921ca68582515a714489326e@lewagon-calendar
+DTSTAMP:20261209T025707Z
+SEQUENCE:0
+SUMMARY:AI Meetup
+LOCATION:Tropical Nomad Space\, Tropical Nomad Coworking\, Jl. Subak Canggu
+  No.2\, Canggu
+DESCRIPTION:AI Meetup at Tropical Nomad Canggu (Tropical Nomad Space) [Busi
+ ness] (Organizer: Tropical Nomad Coworking\, Canggu)\n\nMore info: https:/
+ /tropicalnomad.id/events#12s906thvnq96ci\n\nPlease verify with the organiz
+ er before attending.
+URL:https://tropicalnomad.id/events#12s906thvnq96ci
+STATUS:CONFIRMED
+DTSTART:20261217T103000Z
+DTEND:20261217T120000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:5ab53ecef3f858ae33528468b77bde19108ebb8e@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Beautiverse 2026: Green Beauty for the Future of Wellbeing
 LOCATION:The Meru Sanur
@@ -2234,7 +2280,7 @@ DTEND;VALUE=DATE:20261220
 END:VEVENT
 BEGIN:VEVENT
 UID:0793cf7f1e52619c5d16489d676d588d8de406d4@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:FIELD FEST 2026
 LOCATION:Shore Amora Canggu\, Jl. Pantai Pererenan No.159\, Pererenan\, Kec
@@ -2254,7 +2300,7 @@ DTEND:20261220T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:274ff14a048b9ced62e140295229fdfda08753f4@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Expat. Roasters Taste All Around: Saturday Monthly Tastings Decembe
  r
@@ -2276,7 +2322,7 @@ DTEND:20261219T090000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:5b07766d2a41af6c4630888feccc1e800234738f@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:PARDON THE NOISE
 LOCATION:Sunset Beach Bali\, Jl. Camplung Tanduk No.99\, Seminyak\, Kec. Ku
@@ -2295,7 +2341,7 @@ DTEND:20261219T150000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:cb7acdf53c579b9cae5426ee38bf97ca6e692d79@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Upcoming wellness events
 LOCATION:Ubud
@@ -2310,7 +2356,7 @@ DTEND:20261219T231500Z
 END:VEVENT
 BEGIN:VEVENT
 UID:dc954cd27e819b06bfb08a8253a7f84baeb1aa71@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:The East Bali Coastal & Community Expedition
 LOCATION:RAGAM - Bagi Bagi Nasi (Ragam Community Kitchen)\, Jl. Merta Agung
@@ -2330,7 +2376,7 @@ DTEND:20261220T003000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:6264b248486ee7a57f2e5315edc5fef7559eb921@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Amarta Sunday Market by the Sea
 LOCATION:Amarta Beach Retreat\, Banjar Pasut\, Tibubiu\, Kerambitan\, Taban
@@ -2350,8 +2396,8 @@ DTEND:20270114T110000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:5c8ebba31f405d7fd1eae262ba0d89506b9a03ab@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
+DTSTAMP:20261209T025707Z
+SEQUENCE:1
 SUMMARY:THE FIRST SUNDAY MARKET IN TABANAN IS HERE!
 LOCATION:Amarta Beach Retreat\, Banjar Pasut\, Tibubiu\, Kerambitan\, Taban
  an Regency\, Bali 82161
@@ -2365,13 +2411,13 @@ DESCRIPTION:Introducing Amarta Sunday Market by the Sea a weekly beachfront
  is-here/\n\nPlease verify with the organizer before attending.
 URL:https://thehoneycombers.com/bali/event/the-first-sunday-market-in-taban
  an-is-here/
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 DTSTART:20261220T000000Z
 DTEND:20261220T110000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:33fd08c8358e3bfd2dd1e9ed8e5fae1d3366aa4e@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Bitcoin For Merchants – Use Bitcoin For Your Business (Bali Bitco
  in Island)
@@ -2391,7 +2437,7 @@ DTEND:20261221T093000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2cabb017a78893e66d390d963fac636d6b6f19fc@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Bitcoin for Merchants
 LOCATION:Bitcoin House\, Canggu
@@ -2411,7 +2457,7 @@ DTEND:20261221T103000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:c359baf45a002b418b7a0100f394c0015caef043@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Bitcoin Meetup Canggu
 LOCATION:Bitcoin House Bali
@@ -2428,7 +2474,7 @@ DTEND:20261221T100000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:4ee8e75cab0cdb50931dc97726eb8807c8d98612@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Bitcoin for Beginners
 LOCATION:Bitcoin House Bali
@@ -2445,7 +2491,7 @@ DTEND:20261221T100000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:8be8b59729443ab0c4de501dafa5a0bd6464eb09@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Bitcoin for Beginners
 LOCATION:Bitcoin House\, Canggu
@@ -2464,7 +2510,7 @@ DTEND:20261221T103000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ee1d7c6f6d4723502f61f39c21950e5820cbd216@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Bitcoin Meetup Canggu
 LOCATION:Bitcoin House\, Canggu
@@ -2483,24 +2529,8 @@ DTSTART:20261221T090000Z
 DTEND:20261221T110000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:ea3280d9c4ef2bd56df523c79ef0e8103ec3625d@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
-SUMMARY:Tuesday Game Night at Hatch
-LOCATION:Hatch Uluwatu
-DESCRIPTION:TUESDAY GAMES NIGHT at Hatch Every Tuesday from 5pm – midnigh
- t Embrace your competitive side at Tuesday Games Night! Join us at 5pm for
-  thrilling game tour... (weekly series)\n\nMore info: https://balisquad.co
- m/event/hatch-uluwatu-ZVuG1-\n\nPlease verify with the organizer before at
- tending.
-URL:https://balisquad.com/event/hatch-uluwatu-ZVuG1-
-STATUS:CONFIRMED
-DTSTART:20261222T090000Z
-DTEND:20261222T154500Z
-END:VEVENT
-BEGIN:VEVENT
 UID:ea7d60f7b92487907fd33378d371f575a098d1ab@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Agentic Engineering and Vibe Coding Meetup
 LOCATION:Bitcoin House\, Canggu
@@ -2519,8 +2549,24 @@ DTSTART:20261222T090000Z
 DTEND:20261222T103000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:ea3280d9c4ef2bd56df523c79ef0e8103ec3625d@lewagon-calendar
+DTSTAMP:20261209T025707Z
+SEQUENCE:0
+SUMMARY:Tuesday Game Night at Hatch
+LOCATION:Hatch Uluwatu
+DESCRIPTION:TUESDAY GAMES NIGHT at Hatch Every Tuesday from 5pm – midnigh
+ t Embrace your competitive side at Tuesday Games Night! Join us at 5pm for
+  thrilling game tour... (weekly series)\n\nMore info: https://balisquad.co
+ m/event/hatch-uluwatu-ZVuG1-\n\nPlease verify with the organizer before at
+ tending.
+URL:https://balisquad.com/event/hatch-uluwatu-ZVuG1-
+STATUS:CONFIRMED
+DTSTART:20261222T090000Z
+DTEND:20261222T154500Z
+END:VEVENT
+BEGIN:VEVENT
 UID:0ed1ce90b8a81e16ab41047e6c12fbac373e7678@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Events in Denpasar
 LOCATION:Denpasar
@@ -2534,8 +2580,27 @@ DTSTART:20261223T030000Z
 DTEND:20261223T040000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:105ac287d62467c3cca4037098981527b3fed74e@lewagon-calendar
+DTSTAMP:20261209T025707Z
+SEQUENCE:0
+SUMMARY:Christmas at Aloft
+LOCATION:DEPOT by Aloft\, Jl. Beachwalk Mall\, Pantai\, Kuta\, Kec. Kuta\, 
+ Kabupaten Badung\, Bali 80361
+DESCRIPTION:Celebrate Christmas at Aloft by Marriott Bali Kuta at Beachwalk
+  with two days of poolside fun and a festive rooftop dining experience. 24
+  December | Foam & Festive Beats 4 PM–6 PM at Splash Pool Start Christma
+ s Eve with an afternoon of foam\, refreshing poolside moments and DJ beats
+  at Splash Pool. 25 December | […]\n\nMore info: https://thehoneycombers
+ .com/bali/event/christmas-at-aloft/\n\nPlease verify with the organizer be
+ fore attending.
+URL:https://thehoneycombers.com/bali/event/christmas-at-aloft/
+STATUS:CONFIRMED
+DTSTART:20261224T080000Z
+DTEND:20261225T140000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:2e1b4e4fb25bd8b25dc6a39d87ec0b9b54b9988c@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:waatu Kurisumasu – Christmas Eve Dinner
 LOCATION:waatu Bali\, Jalan Pantai Selatan Gau\, Ungasan 80362\, Bali\, Ind
@@ -2555,7 +2620,7 @@ DTEND:20261224T150000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:cbf7f750cdcc4b20c6dfbdcd542722f8277bf92b@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:THE GIFT OF PRESENCE
 LOCATION:REVĪVŌ WELLNESS RESORT\, Jln. Desa Sawangan\, Kelurahan Benoa\, 
@@ -2573,7 +2638,7 @@ DTEND:20261224T103000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:5fad468724e6259834b1dca60773dc1bc0e90de7@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:2
 SUMMARY:Christmas Dinner in Ubud 2026: 4-Course Wood-Fired Feast at ORYn
 LOCATION:ORYn Wood-Fired Restaurant & Cocktail Bar\, Jalan Monkey Forest\, 
@@ -2593,8 +2658,8 @@ DTEND:20261225T170000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:cc9adf7f3a603ad156cb1c378384328fb748d20f@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
+DTSTAMP:20261209T025707Z
+SEQUENCE:1
 SUMMARY:ORYn Smoke & Spice Christmas
 LOCATION:ORYn Ubud\, ORYn\, Jalan Monkey Forest\, 80571
 DESCRIPTION:No snow on Monkey Forest Road. Just smoke. This Christmas\, ORY
@@ -2605,13 +2670,13 @@ DESCRIPTION:No snow on Monkey Forest Road. Just smoke. This Christmas\, ORY
  i/event/oryn-smoke-spice-christmas/\n\nPlease verify with the organizer be
  fore attending.
 URL:https://thehoneycombers.com/bali/event/oryn-smoke-spice-christmas/
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 DTSTART:20261224T090000Z
 DTEND:20261225T170000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bbe72157a52b52b892404ee07df27091857c30fd@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Christmas Lunch & Dinner Ubud
 LOCATION:Apéritif Restaurant\, Br. Nagi\, Jl. Lanyahan\, Petulu\, Kecamata
@@ -2631,7 +2696,7 @@ DTEND:20261225T140000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:1d7f649dd91db678cca01ed65e0144e05033a9ac@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:A Season To Feast
 LOCATION:Tablespoon Ubud\, Jalan Suweta Ubud
@@ -2648,7 +2713,7 @@ DTEND:20261225T150000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:4ce825bfb41025753a2213a250b83291243f43e6@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:CHRISTMAS EVE DINNER at TUI BLUE Berawa
 LOCATION:TUI BLUE Berawa\, Jl. Pantai Berawa No.101\, Tibubeneng\, Kec. Kut
@@ -2668,7 +2733,7 @@ DTEND:20261224T140000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:909fb441761d666cd9b52051c70e55df90fa1756@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:The Christmas Glow
 LOCATION:Clay Craft Restaurant at Renaissance Bali Uluwatu Resort & Spa\, J
@@ -2686,7 +2751,7 @@ DTEND:20261224T140000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:625580aa7577fe382ae0fff82855a689308c9b8a@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Christmas Eve | The Revival Feast
 LOCATION:REVĪVŌ WELLNESS RESORT\, JLN. DESA SAWANGAN\, KELURAHAN BENOA\, 
@@ -2704,7 +2769,7 @@ DTEND:20261224T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:752f465a7cf8b77d79839a3b69b3e5e58f0f2866@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Christmas Brunch at From Here Bali
 LOCATION:FROM HERE BALI\, Danau poso No. 54\, Denpasar\, Bali\, Indonesia 8
@@ -2724,7 +2789,7 @@ DTEND:20261225T070000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d4451e8f7bee47f93788beb5c5e4f1a5b1372827@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Sandy Santa Brunch
 LOCATION:Roosterfish Beach Club\, Jl. Pantai Pandawa\, Kutuh\, Kec. Kuta Se
@@ -2743,8 +2808,8 @@ DTEND:20261225T080000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:4a7ab0c6680ce6070661b81449eb90ba3868cdf4@lewagon-calendar
-DTSTAMP:20261208T054948Z
-SEQUENCE:0
+DTSTAMP:20261209T025707Z
+SEQUENCE:1
 SUMMARY:Christmas Lunch & Dinner in the Heart of Ubud
 LOCATION:The Blue Door\, Ubud\, Jl. Monkey Forest Ubud
 DESCRIPTION:Tis the season to gather the people who matter most\, and there
@@ -2756,13 +2821,13 @@ DESCRIPTION:Tis the season to gather the people who matter most\, and there
  efore attending.
 URL:https://thehoneycombers.com/bali/event/christmas-lunch-dinner-in-the-he
  art-of-ubud/
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 DTSTART:20261225T040000Z
 DTEND:20261225T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d0ae3e0f84c5881ba4c6b7b2f73d0421ad11ac68@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:NYE Party : Ocean Odssey
 LOCATION:Roosterfish Beach Club\, Jl. Pantai Pandawa\, Kutuh\, Kec. Kuta Se
@@ -2782,7 +2847,7 @@ DTEND:20261231T180000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:201462c3dd866eb8ae781b94ee6dcbedb7adb33d@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:Midnight Masquerade New Year’s Eve 2026 at Pinstripe Bar
 LOCATION:Pinstripe Bar\, Br. Nagi\, Jl. Lanyahan\, Petulu\, Kecamatan Ubud\
@@ -2803,7 +2868,7 @@ DTEND:20261231T155900Z
 END:VEVENT
 BEGIN:VEVENT
 UID:7e6ed46378784fed4ce58995e32428b8965b1ca1@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:waatu Ōmisoka – New Year's Eve Dinner
 LOCATION:waatu Bali\, Jalan Pantai Selatan Gau\, Ungasan 80362\, Bali\, Ind
@@ -2824,7 +2889,7 @@ DTEND:20261231T150000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:59ac6c4b9c802d14238f8b46edceb6dc006dcc2c@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:NYE Dinner : Radiance Reloaded
 LOCATION:Clay Craft at Renaissance Bali Uluwatu Resort & Spa\, Jl. Pantai B
@@ -2844,7 +2909,7 @@ DTEND:20261231T150000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:dee0cffd09273e078beffc8aac715ec6f175d43c@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:New Year's Eve 2026 at The Blue Door\, Ubud
 LOCATION:The Blue Door\, Jl. Monkey Forest\, Ubud
@@ -2863,7 +2928,7 @@ DTEND:20261231T200000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:816c3b53ef60eda777b05d5e624d2ff4fb79d0a9@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:NYE Party : Reload The Beat
 LOCATION:R Bar at Renaissance Bali Uluwatu Resort & Spa\, Jl. Pantai Balang
@@ -2882,7 +2947,7 @@ DTEND:20261231T170000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:e4e9963abbd452d2cee18ec590f00cbe22aec10b@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:MRS SIPPY NYD POOL PARTY
 LOCATION:Mrs Sippy Bali\, Jl. Taman Ganesha\, Gang Gagak 8 Kerobokan Kelod 
@@ -2901,7 +2966,7 @@ DTEND:20270101T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:8f23faa1612469976fb8abde60790282d97dc702@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:First Tide Brunch
 LOCATION:Roosterfish Beach Club\, Jl. Pantai Pandawa\, Kutuh\, Kec. Kuta Se
@@ -2920,7 +2985,7 @@ DTEND:20270101T080000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:a460477535e850dfa5a1b4be7d713dc8e2b77fd4@lewagon-calendar
-DTSTAMP:20261208T054948Z
+DTSTAMP:20261209T025707Z
 SEQUENCE:0
 SUMMARY:How I AI #25: Free AI Meetup in Canggu\, Bali
 LOCATION:Seoul Soul Project\, 80361\, Jl. Canggu Padang Linjong No.61\, Can

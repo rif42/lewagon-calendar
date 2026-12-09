@@ -1,18 +1,18 @@
 {
-  "ran_at": "2026-12-08T05:49:48.117507Z",
-  "event_count": 170,
+  "ran_at": "2026-12-09T02:57:07.626761Z",
+  "event_count": 174,
   "sources": {
     "baligasm": {
       "status": "error",
-      "count": 154,
+      "count": 153,
       "normalized": 0,
-      "normalize_errors": 154,
-      "error": "154 event(s) failed normalization"
+      "normalize_errors": 153,
+      "error": "153 event(s) failed normalization"
     },
     "balisquad": {
       "status": "ok",
-      "count": 68,
-      "normalized": 68
+      "count": 66,
+      "normalized": 66
     },
     "bitcoinid_bali": {
       "status": "ok",
@@ -43,18 +43,18 @@
     },
     "luma": {
       "status": "ok",
-      "count": 5,
-      "normalized": 5
+      "count": 4,
+      "normalized": 4
     },
     "meetup": {
       "status": "ok",
-      "count": 9,
-      "normalized": 9
+      "count": 8,
+      "normalized": 8
     },
     "miranesia": {
       "status": "ok",
-      "count": 22,
-      "normalized": 22
+      "count": 19,
+      "normalized": 19
     },
     "notion_favolist": {
       "status": "ok",
@@ -67,10 +67,9 @@
       "normalized": 4
     },
     "tropicalnomad": {
-      "status": "error",
-      "count": 0,
-      "error": "RuntimeError: parser assert failed: no event payloads on https://tropicalnomad.id/events",
-      "normalized": 0
+      "status": "ok",
+      "count": 2,
+      "normalized": 2
     },
     "bstc": {
       "status": "ok",
