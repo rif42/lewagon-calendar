@@ -1,23 +1,23 @@
 {
-  "ran_at": "2026-12-10T07:11:33.487624Z",
+  "ran_at": "2026-12-11T08:41:54.559073Z",
   "event_count": 187,
   "sources": {
     "baligasm": {
       "status": "error",
-      "count": 152,
+      "count": 150,
       "normalized": 0,
-      "normalize_errors": 152,
-      "error": "152 event(s) failed normalization"
+      "normalize_errors": 150,
+      "error": "150 event(s) failed normalization"
     },
     "balisquad": {
       "status": "ok",
-      "count": 68,
-      "normalized": 68
+      "count": 67,
+      "normalized": 67
     },
     "bitcoinid_bali": {
       "status": "ok",
-      "count": 5,
-      "normalized": 5
+      "count": 6,
+      "normalized": 6
     },
     "bitcoinonly": {
       "status": "ok",
@@ -53,8 +53,8 @@
     },
     "miranesia": {
       "status": "ok",
-      "count": 18,
-      "normalized": 18
+      "count": 17,
+      "normalized": 17
     },
     "notion_favolist": {
       "status": "ok",
@@ -72,9 +72,10 @@
       "normalized": 2
     },
     "bstc": {
-      "status": "ok",
-      "count": 1,
-      "normalized": 1
+      "status": "error",
+      "count": 0,
+      "normalized": 0,
+      "error": "parser assert failed: yielded 0 raw events (no dated links)"
     },
     "remotebuilders": {
       "status": "error",
