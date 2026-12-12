@@ -1,13 +1,13 @@
 {
-  "ran_at": "2026-12-11T08:41:54.559073Z",
-  "event_count": 187,
+  "ran_at": "2026-12-12T08:58:26.530927Z",
+  "event_count": 168,
   "sources": {
     "baligasm": {
       "status": "error",
-      "count": 150,
+      "count": 144,
       "normalized": 0,
-      "normalize_errors": 150,
-      "error": "150 event(s) failed normalization"
+      "normalize_errors": 144,
+      "error": "144 event(s) failed normalization"
     },
     "balisquad": {
       "status": "ok",
@@ -16,13 +16,14 @@
     },
     "bitcoinid_bali": {
       "status": "ok",
-      "count": 6,
-      "normalized": 6
+      "count": 5,
+      "normalized": 5
     },
     "bitcoinonly": {
-      "status": "ok",
-      "count": 1,
-      "normalized": 1
+      "status": "error",
+      "count": 0,
+      "error": "RuntimeError: parser assert failed: no upcoming blocks on https://bitcoinonly.events/bitcoin-indonesia/",
+      "normalized": 0
     },
     "bwork": {
       "status": "error",
@@ -43,13 +44,13 @@
     },
     "luma": {
       "status": "ok",
-      "count": 3,
-      "normalized": 3
+      "count": 2,
+      "normalized": 2
     },
     "meetup": {
       "status": "ok",
-      "count": 5,
-      "normalized": 5
+      "count": 4,
+      "normalized": 4
     },
     "miranesia": {
       "status": "ok",
@@ -63,8 +64,8 @@
     },
     "now_bali": {
       "status": "ok",
-      "count": 4,
-      "normalized": 4
+      "count": 3,
+      "normalized": 3
     },
     "tropicalnomad": {
       "status": "ok",
