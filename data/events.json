@@ -14,7 +14,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/glow-and-unwid/",
     "source": "honeycombers",
     "discovered_at": "2026-11-29T23:24:23.478144Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -33,7 +33,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/circa-friday-luigis-x-say-less/",
     "source": "honeycombers",
     "discovered_at": "2026-10-23T19:34:06.077957Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -52,159 +52,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/festive-season-by-mr-smash-burger-chrismash-combo/",
     "source": "honeycombers",
     "discovered_at": "2026-12-08T05:49:48.117507Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
-    "sequence": 0,
-    "status": "confirmed"
-  },
-  {
-    "uid": "c905a80f9129c9820183e6f14d18872922963931",
-    "name": "Amarta Sunday Market by the Sea",
-    "location": "Amarta Beach Retreat, Banjar Pasut, Tibubiu, Kerambitan, Tabanan Regency, Bali 82161",
-    "description": "THE FIRST SUNDAY MARKET IN TABANAN IS HERE! Introducing Amarta Sunday Market by the Sea a weekly beachfront gathering celebrating local vendors, creativity, food, music, and community. Discover local food, pastries, fashion, accessories, beauty, wellness, handmade crafts, and organic products, all by the beautiful Pasut Beach. 📅 Starting 6 December 2026 🕗 Every Sunday, 8 […] (weekly series)",
-    "start_utc": "2026-12-13T00:00:00Z",
-    "finish_utc": "2027-01-07T11:00:00Z",
-    "all_day": false,
-    "area": "Tabanan",
-    "category": "Other",
-    "cost": null,
-    "free": false,
-    "source_url": "https://thehoneycombers.com/bali/event/amarta-sunday-market-by-the-sea/",
-    "source": "honeycombers",
-    "discovered_at": "2026-12-01T07:58:23.289639Z",
-    "last_seen_at": "2026-12-13T07:07:45.351325Z",
-    "sequence": 1,
-    "status": "stale"
-  },
-  {
-    "uid": "fef0cdabe968e1db84c87c97a2665c2364612ca4",
-    "name": "🏸 BAGUS BADMINTON CLUB – WEEKLY SMASH & SOCIALIZE",
-    "location": "Karmayoga Badminton Center, Canggu",
-    "description": "1 going · Come join us for a fun evening of badminton, fitness, and friendly competition! 🏸💦💪 ⏰ When: Monday, 8:00 PM – 10:00 PM 📍 Where: Court 2, K...",
-    "start_utc": "2026-12-14T12:00:00Z",
-    "finish_utc": "2026-12-14T14:00:00Z",
-    "all_day": false,
-    "area": "Canggu",
-    "category": "Surf",
-    "cost": null,
-    "free": false,
-    "source_url": "https://balisquad.com/event/bagus-badminton-club-FyCImB",
-    "source": "balisquad",
-    "discovered_at": "2026-12-10T07:11:33.487624Z",
-    "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 0,
-    "status": "confirmed"
-  },
-  {
-    "uid": "acb771c210f74320cdccd2bbd22737fe37c9d512",
-    "name": "🍻 Dinner, Drinks & a Little Brainpower – Monday Night in Ubud!",
-    "location": "The Melting Pot Saloon, Ubud",
-    "description": "2 going · Looking for somewhere to catch up with friends without spending the entire evening talking about work or holiday plans? Make your Monday dinne...",
-    "start_utc": "2026-12-14T12:00:00Z",
-    "finish_utc": "2026-12-14T14:00:00Z",
-    "all_day": false,
-    "area": "Ubud",
-    "category": "Arts & Culture",
-    "cost": null,
-    "free": false,
-    "source_url": "https://balisquad.com/event/the-melting-pot-saloon-_PiiLm",
-    "source": "balisquad",
-    "discovered_at": "2026-12-11T08:41:54.559073Z",
-    "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 1,
-    "status": "confirmed"
-  },
-  {
-    "uid": "faac85b3049194c912bfb1858c039ad962c47cd2",
-    "name": "Upcoming business and startup events",
-    "location": "Canggu",
-    "description": "See upcoming business and startup events in Bali, with dates, areas, and which ones are free. RSVP on BaliSquad.",
-    "start_utc": "2026-12-15T03:00:00Z",
-    "finish_utc": null,
-    "all_day": false,
-    "area": "Canggu",
-    "category": "Arts & Culture",
-    "cost": null,
-    "free": false,
-    "source_url": "https://balisquad.com/event/category/business",
-    "source": "balisquad",
-    "discovered_at": "2026-12-12T08:58:26.530927Z",
-    "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 0,
-    "status": "confirmed"
-  },
-  {
-    "uid": "915259344e25527a92089152382cef880d00ad91",
-    "name": "Mastermind: Tribal Solutions",
-    "location": "Tribal Bali Coworking Hostel, Canggu",
-    "description": "1 going · ​Join us for the Tribal Solutions: a dynamic 1-hour session where ideas spark, challenges get solved, and connections are made! ​Here’s how it...",
-    "start_utc": "2026-12-15T03:00:00Z",
-    "finish_utc": "2026-12-15T04:00:00Z",
-    "all_day": false,
-    "area": "Canggu",
-    "category": "Arts & Culture",
-    "cost": null,
-    "free": false,
-    "source_url": "https://balisquad.com/event/tribal-bali-1-sGnrVJ",
-    "source": "balisquad",
-    "discovered_at": "2026-12-10T07:11:33.487624Z",
-    "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 0,
-    "status": "confirmed"
-  },
-  {
-    "uid": "0531bc900233ddee6f15e18795cc1870ad558ab5",
-    "name": "Upcoming parties",
-    "location": "Uluwatu",
-    "description": "See upcoming parties in Bali, with dates, areas, and which ones are free. RSVP on BaliSquad.",
-    "start_utc": "2026-12-15T05:00:00Z",
-    "finish_utc": null,
-    "all_day": false,
-    "area": "Uluwatu",
-    "category": "Arts & Culture",
-    "cost": null,
-    "free": false,
-    "source_url": "https://balisquad.com/event/category/party",
-    "source": "balisquad",
-    "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 0,
-    "status": "cancelled"
-  },
-  {
-    "uid": "f2a5dc14a04f50d5fd2d7823b1fe307d5be487d3",
-    "name": "Beginner Indonesian Language Class",
-    "location": "BukitHub Coworking ( 24x7 ), Uluwatu",
-    "description": "5 going · Living in Bali and want to speak the local language with more confidence? Join our Indonesian Language Class , A fun, beginner-friendly sessio...",
-    "start_utc": "2026-12-15T05:00:00Z",
-    "finish_utc": "2026-12-15T06:00:00Z",
-    "all_day": false,
-    "area": "Uluwatu",
-    "category": "Arts & Culture",
-    "cost": null,
-    "free": false,
-    "source_url": "https://balisquad.com/event/bukithub-coworking-QFua6x",
-    "source": "balisquad",
-    "discovered_at": "2026-12-11T08:41:54.559073Z",
-    "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 2,
-    "status": "confirmed"
-  },
-  {
-    "uid": "9ca9326730691906a93f34c7e72a832240d12239",
-    "name": "Savaya Tuesday",
-    "location": "Savaya Bali, Uluwatu",
-    "description": "2 going · 🎟️ Guest list Complimentary entry before 6:00 PM , reduced cover after 6:00 PM. Arrive early to avoid long lines. Each guest must register in...",
-    "start_utc": "2026-12-15T05:00:00Z",
-    "finish_utc": null,
-    "all_day": false,
-    "area": "Uluwatu",
-    "category": "Arts & Culture",
-    "cost": null,
-    "free": false,
-    "source_url": "https://balisquad.com/event/savaya-4ZS7l1",
-    "source": "balisquad",
-    "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-14T07:14:14.222506Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -243,8 +91,8 @@
     "source": "balisquad",
     "discovered_at": "2026-12-11T08:41:54.559073Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 1,
-    "status": "confirmed"
+    "sequence": 2,
+    "status": "stale"
   },
   {
     "uid": "21d88b7fc6c7f8fd08d732c93cf9d6eaab1418d9",
@@ -262,8 +110,8 @@
     "source": "balisquad",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 1,
-    "status": "confirmed"
+    "sequence": 2,
+    "status": "stale"
   },
   {
     "uid": "da52048c50cccc764f44b9050ca02cf3b52119b7",
@@ -281,8 +129,8 @@
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 0,
-    "status": "confirmed"
+    "sequence": 1,
+    "status": "stale"
   },
   {
     "uid": "0ec93a5a79c4e7064de8a90b2480b1cee83beb63",
@@ -300,8 +148,8 @@
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 0,
-    "status": "confirmed"
+    "sequence": 1,
+    "status": "stale"
   },
   {
     "uid": "e691391fda34f73179335214418cb7c070710f28",
@@ -319,8 +167,8 @@
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 0,
-    "status": "confirmed"
+    "sequence": 1,
+    "status": "stale"
   },
   {
     "uid": "89dbc791ffa964efd1a5f3852ca9e395fca52e93",
@@ -414,8 +262,8 @@
     "source": "balisquad",
     "discovered_at": "2026-12-11T08:41:54.559073Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 0,
-    "status": "confirmed"
+    "sequence": 1,
+    "status": "stale"
   },
   {
     "uid": "8803220b7aa05aae1455e6e959f6c1bcd423d550",
@@ -433,8 +281,8 @@
     "source": "luma",
     "discovered_at": "2026-12-01T07:58:23.289639Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 0,
-    "status": "confirmed"
+    "sequence": 1,
+    "status": "stale"
   },
   {
     "uid": "f317c1a045f6cf0524df26f6a7901546f215ee65",
@@ -471,8 +319,8 @@
     "source": "balisquad",
     "discovered_at": "2026-12-11T08:41:54.559073Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 0,
-    "status": "confirmed"
+    "sequence": 1,
+    "status": "stale"
   },
   {
     "uid": "baa5e2e69140cee18fee58fb255b45b911e4d521",
@@ -528,8 +376,8 @@
     "source": "balisquad",
     "discovered_at": "2026-12-11T08:41:54.559073Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 1,
-    "status": "confirmed"
+    "sequence": 2,
+    "status": "stale"
   },
   {
     "uid": "5e09ba666c7d8a2d2722605c8a81ed00797fbbc2",
@@ -547,8 +395,8 @@
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 0,
-    "status": "confirmed"
+    "sequence": 1,
+    "status": "stale"
   },
   {
     "uid": "5376a5c51a147e54ea63d4a25f74fe2676bfd60a",
@@ -565,7 +413,7 @@
     "source_url": "https://miranesia.com/bali/kuta/edtec-2026-12-16-c3430740c151/",
     "source": "miranesia",
     "discovered_at": "2026-12-02T14:40:30.268381Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -584,7 +432,7 @@
     "source_url": "https://balisquad.com/event/category/social",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "cancelled"
   },
@@ -592,7 +440,7 @@
     "uid": "3a910ed43cff9df55bd10a3278b17e5fb7964e32",
     "name": "Co-Working Session for Entrepreneurs in Denpasar",
     "location": "Argos SpecialitÃ  Espresso, Denpasar",
-    "description": "1 going · Welcome to the most dynamic co-working session in Denpasar for entrepreneurs. Working from home every day can get monotonous and isolating. Th...",
+    "description": "2 went · Welcome to the most dynamic co-working session in Denpasar for entrepreneurs. Working from home every day can get monotonous and isolating. Tha...",
     "start_utc": "2026-12-16T04:00:00Z",
     "finish_utc": "2026-12-16T08:00:00Z",
     "all_day": false,
@@ -603,8 +451,8 @@
     "source_url": "https://balisquad.com/event/annisa-oktaviane-gSMhJS",
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
-    "sequence": 0,
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 1,
     "status": "confirmed"
   },
   {
@@ -622,9 +470,28 @@
     "source_url": "https://balisquad.com/event/in/denpasar",
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
+  },
+  {
+    "uid": "8fe037fd4c534bda6f94aad193340dc3fe377723",
+    "name": "Events in Uluwatu",
+    "location": "Uluwatu",
+    "description": "Find public events in Uluwatu, Bali. Sports, social, wellness, tech and AI, and community meetups — browse and RSVP on BaliSquad.",
+    "start_utc": "2026-12-16T05:00:00Z",
+    "finish_utc": null,
+    "all_day": false,
+    "area": "Uluwatu",
+    "category": "Surf",
+    "cost": null,
+    "free": false,
+    "source_url": "https://balisquad.com/event/in/uluwatu",
+    "source": "balisquad",
+    "discovered_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 0,
+    "status": "cancelled"
   },
   {
     "uid": "a0a19d181f9d1634955ae6260090ea3c2f33f8a3",
@@ -646,25 +513,6 @@
     "status": "confirmed"
   },
   {
-    "uid": "8fe037fd4c534bda6f94aad193340dc3fe377723",
-    "name": "Events in Uluwatu",
-    "location": "Uluwatu",
-    "description": "Find public events in Uluwatu, Bali. Sports, social, wellness, tech and AI, and community meetups — browse and RSVP on BaliSquad.",
-    "start_utc": "2026-12-16T05:00:00Z",
-    "finish_utc": null,
-    "all_day": false,
-    "area": "Uluwatu",
-    "category": "Surf",
-    "cost": null,
-    "free": false,
-    "source_url": "https://balisquad.com/event/in/uluwatu",
-    "source": "balisquad",
-    "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
-    "sequence": 0,
-    "status": "cancelled"
-  },
-  {
     "uid": "3c13dce3f70dd261a52098b200ff4dacedcb4fd1",
     "name": "Lunch with 5 strangers",
     "location": "Secana rooftop, Canggu, Canggu",
@@ -684,6 +532,25 @@
     "status": "confirmed"
   },
   {
+    "uid": "85ceeec65824ec4261ee6ff54dcdc5e8d865c043",
+    "name": "Upcoming parties",
+    "location": "Kuta",
+    "description": "See upcoming parties in Bali, with dates, areas, and which ones are free. RSVP on BaliSquad.",
+    "start_utc": "2026-12-16T08:00:00Z",
+    "finish_utc": null,
+    "all_day": false,
+    "area": "Other",
+    "category": "Arts & Culture",
+    "cost": null,
+    "free": false,
+    "source_url": "https://balisquad.com/event/category/party",
+    "source": "balisquad",
+    "discovered_at": "2026-12-16T08:11:30.725793Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 0,
+    "status": "cancelled"
+  },
+  {
     "uid": "91a40906404ffb5759a773a871ecd8611411e756",
     "name": "Upcoming tech and AI events",
     "location": "Uluwatu",
@@ -698,7 +565,7 @@
     "source_url": "https://balisquad.com/event/category/tech",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -706,7 +573,7 @@
     "uid": "2a2c3af77ceceeeb29150ef07c76b1d48e79fd73",
     "name": "Kitty Amor - Zumana",
     "location": "Zumana Bali, Kuta",
-    "description": "1 going · Kitty Amor is one of the leading voices in global Afro-house, known for blending African rhythms, soulful melodies, and cultural storytelling...",
+    "description": "2 going · Kitty Amor is one of the leading voices in global Afro-house, known for blending African rhythms, soulful melodies, and cultural storytelling...",
     "start_utc": "2026-12-16T08:00:00Z",
     "finish_utc": null,
     "all_day": false,
@@ -717,8 +584,8 @@
     "source_url": "https://balisquad.com/event/zumana-bali-OXtWv8",
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
-    "sequence": 1,
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 2,
     "status": "confirmed"
   },
   {
@@ -736,7 +603,26 @@
     "source_url": "https://balisquad.com/event/bukitsocial-xak7RG",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 0,
+    "status": "confirmed"
+  },
+  {
+    "uid": "c8ccdb419587cd57fa01efc59dbfb081a60d21db",
+    "name": "Events in Kuta",
+    "location": "Kuta",
+    "description": "Find public events in Kuta, Bali. Sports, social, wellness, tech and AI, and community meetups — browse and RSVP on BaliSquad.",
+    "start_utc": "2026-12-16T08:00:00Z",
+    "finish_utc": null,
+    "all_day": false,
+    "area": "Other",
+    "category": "Surf",
+    "cost": null,
+    "free": false,
+    "source_url": "https://balisquad.com/event/in/kuta",
+    "source": "balisquad",
+    "discovered_at": "2026-12-16T08:11:30.725793Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -755,7 +641,7 @@
     "source_url": "https://balisquad.com/event/category/business",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -763,7 +649,7 @@
     "uid": "91cab2f9535d0d82b9bf994878fbd70f830bc1c6",
     "name": "Living Authentically: From Stressed to Inspired",
     "location": "Little Brew Bali, Others",
-    "description": "5 going · A workshop that encourages vulnerability while exploring our very human challenges in reciprocity with each other. This week’s theme: Celebrat...",
+    "description": "6 going · A workshop that encourages vulnerability while exploring our very human challenges in reciprocity with each other. This week’s theme: Celebrat...",
     "start_utc": "2026-12-16T09:00:00Z",
     "finish_utc": "2026-12-16T10:15:00Z",
     "all_day": false,
@@ -774,8 +660,8 @@
     "source_url": "https://balisquad.com/event/loko-community-1-73hsYK",
     "source": "balisquad",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
-    "sequence": 1,
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 2,
     "status": "confirmed"
   },
   {
@@ -793,7 +679,7 @@
     "source_url": "https://balisquad.com/event/tribal-bali-1-HYA9PD",
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -812,7 +698,7 @@
     "source_url": "https://balisquad.com/event/in/canggu",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "cancelled"
   },
@@ -820,7 +706,7 @@
     "uid": "c86d341dca5bc5c1f8a31f4b60313ff6728974bf",
     "name": "Tribal Talks",
     "location": "Tribal Coworking Hostel, Pererenan",
-    "description": "Case studies of WeChat and Meituan show how Chinese super-apps grew into full ecosystems, told by a speaker with 17 years of experience building businesses in China. Founders and startup builders leave with ideas for new revenue streams and stronger customer loyalty, plus a view of how AI is reshaping competition. (Organizer: Laras) Register: https://balisquad.com/event/tribal-bali-1-HYA9PD",
+    "description": "Case studies of WeChat and Meituan show how Chinese super-apps grew into full ecosystems, told by a speaker with 17 years of experience building businesses in China. Founders and startup builders leave with ideas for new revenue streams and stronger customer loyalty, plus a view of how AI is reshaping competition. (Organizer: Laras) Register: https://lu.ma/3vg2uz6c",
     "start_utc": "2026-12-16T09:00:00Z",
     "finish_utc": "2026-12-16T10:00:00Z",
     "all_day": false,
@@ -831,8 +717,8 @@
     "source_url": "https://miranesia.com/bali/canggu/tribal-talks-2026-12-16-515911b232bf/",
     "source": "miranesia",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
-    "sequence": 0,
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 1,
     "status": "confirmed"
   },
   {
@@ -850,7 +736,7 @@
     "source_url": "https://balisquad.com/event/category/wellness",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -869,7 +755,7 @@
     "source_url": "https://balisquad.com/event/category/gaming",
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -877,7 +763,7 @@
     "uid": "d141b76b190a07bf97d65c88324325f196aa0235",
     "name": "Weekly Board Game Night",
     "location": "Little Brew Bali, Others",
-    "description": "1 going · Step into a world of excitement, connections and fun with this weekly Board Game Night! 🎲🎲 Join us for an evening of friendly competition an...",
+    "description": "4 going · Step into a world of excitement, connections and fun with this weekly Board Game Night! 🎲🎲 Join us for an evening of friendly competition an...",
     "start_utc": "2026-12-16T09:30:00Z",
     "finish_utc": "2026-12-16T13:00:00Z",
     "all_day": false,
@@ -888,8 +774,8 @@
     "source_url": "https://balisquad.com/event/loko-community-1-9sXt7m",
     "source": "balisquad",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
-    "sequence": 0,
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 1,
     "status": "confirmed"
   },
   {
@@ -907,7 +793,7 @@
     "source_url": "https://balisquad.com/event/livit-hub-4IMZ37",
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -926,7 +812,7 @@
     "source_url": "https://balisquad.com/event/in/sanur",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -945,7 +831,26 @@
     "source_url": "https://balisquad.com/event/category/gaming/board-games",
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 0,
+    "status": "confirmed"
+  },
+  {
+    "uid": "40ec5bef6f24c745b91cf8f4cffedae93a3dde5b",
+    "name": "Upcoming sports events",
+    "location": "Canggu",
+    "description": "See upcoming sports events in Bali, with dates, areas, and which ones are free. RSVP on BaliSquad.",
+    "start_utc": "2026-12-16T10:00:00Z",
+    "finish_utc": null,
+    "all_day": false,
+    "area": "Canggu",
+    "category": "Surf",
+    "cost": null,
+    "free": false,
+    "source_url": "https://balisquad.com/event/category/sports",
+    "source": "balisquad",
+    "discovered_at": "2026-12-16T08:11:30.725793Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -964,7 +869,7 @@
     "source_url": "https://balisquad.com/event/salty-soul-kitchen-and-bar-Lw4PZ4",
     "source": "balisquad",
     "discovered_at": "2026-12-11T08:41:54.559073Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -972,7 +877,7 @@
     "uid": "91fb9f1ff56fb83d012d17b410bfd3fbb58a7cdc",
     "name": "How I AI #24: Free AI Meetup in Canggu, Bali",
     "location": "Seoul Soul Project, Canggu",
-    "description": "3 going · Free weekly AI meetup for founders and builders in Canggu, Bali, hosted by Seoul Soul Project and moderated by Bali Startup & Tech (BSTC). Wed...",
+    "description": "4 going · Our last event of 2026. Doors 6pm, Wed 16 Dec. Come along and bring a mate who's building something. We're back on Wed 6 January. Free weekly...",
     "start_utc": "2026-12-16T10:00:00Z",
     "finish_utc": "2026-12-16T13:00:00Z",
     "all_day": false,
@@ -983,8 +888,8 @@
     "source_url": "https://balisquad.com/event/bali-startup-tech-community-nRe3Xw",
     "source": "balisquad",
     "discovered_at": "2026-12-11T08:41:54.559073Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
-    "sequence": 1,
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 2,
     "status": "confirmed"
   },
   {
@@ -1002,7 +907,7 @@
     "source_url": "https://balisquad.com/event/hello-kicko-padel-fdzqR8",
     "source": "balisquad",
     "discovered_at": "2026-12-12T08:58:26.530927Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1021,7 +926,7 @@
     "source_url": "https://balisquad.com/event/in/seminyak",
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1040,7 +945,45 @@
     "source_url": "https://miranesia.com/bali/canggu/how-i-ai-24-2026-12-16-056e30c3ebc0/",
     "source": "miranesia",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 0,
+    "status": "confirmed"
+  },
+  {
+    "uid": "8940d088bc1e7aba8e6ad4d0521db56100fb4178",
+    "name": "Badminton Wendesday 1900",
+    "location": "Karmayoga Badminton Center, Canggu",
+    "description": "1 going · We gather to play Badminton Wendesday 1900 every week. Come Join us for perfect mix of fun, fitness, and friendly competition! 🏸💦💪 ⌚ When :...",
+    "start_utc": "2026-12-16T11:00:00Z",
+    "finish_utc": "2026-12-16T13:00:00Z",
+    "all_day": false,
+    "area": "Canggu",
+    "category": "Surf",
+    "cost": null,
+    "free": false,
+    "source_url": "https://balisquad.com/event/cecilia1-qthD9W",
+    "source": "balisquad",
+    "discovered_at": "2026-12-16T08:11:30.725793Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 0,
+    "status": "confirmed"
+  },
+  {
+    "uid": "66e02cc507610fc8bf41cfcdce03ebce780b5859",
+    "name": "BALI FOUNDERS: Startup Growth Mastermind",
+    "location": "B Work Bali, Jl. Nelayan No.9C, Canggu, Kec. Kuta Utara, Kabupaten Badung, Bali 80361, Indonesia",
+    "description": "Elevate your professional journey with BWork. Our calendar is packed with networking, skill-sharing workshops, and community mixers designed to help you grow. Register: https://luma.com/8j2h951e",
+    "start_utc": "2026-12-16T11:00:00Z",
+    "finish_utc": "2026-12-16T12:00:00Z",
+    "all_day": false,
+    "area": "Canggu",
+    "category": "Coworking & Tech",
+    "cost": null,
+    "free": false,
+    "source_url": "https://luma.com/8j2h951e",
+    "source": "luma",
+    "discovered_at": "2026-12-08T05:49:48.117507Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1064,25 +1007,6 @@
     "status": "confirmed"
   },
   {
-    "uid": "66e02cc507610fc8bf41cfcdce03ebce780b5859",
-    "name": "BALI FOUNDERS: Startup Growth Mastermind",
-    "location": "B Work Bali, Jl. Nelayan No.9C, Canggu, Kec. Kuta Utara, Kabupaten Badung, Bali 80361, Indonesia",
-    "description": "Elevate your professional journey with BWork. Our calendar is packed with networking, skill-sharing workshops, and community mixers designed to help you grow. Register: https://luma.com/8j2h951e",
-    "start_utc": "2026-12-16T11:00:00Z",
-    "finish_utc": "2026-12-16T12:00:00Z",
-    "all_day": false,
-    "area": "Canggu",
-    "category": "Coworking & Tech",
-    "cost": null,
-    "free": false,
-    "source_url": "https://luma.com/8j2h951e",
-    "source": "luma",
-    "discovered_at": "2026-12-08T05:49:48.117507Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
-    "sequence": 0,
-    "status": "confirmed"
-  },
-  {
     "uid": "9750c98cd4015ed2337c46f0441a0436f1cf8388",
     "name": "Thursday Badminton",
     "location": "Bali Jimbaran Badminton Arena",
@@ -1097,8 +1021,27 @@
     "source_url": "https://balisquad.com/event/bukitsocial-pErBn1",
     "source": "balisquad",
     "discovered_at": "2026-12-12T08:58:26.530927Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 1,
+    "status": "confirmed"
+  },
+  {
+    "uid": "899f6b7574f786e45c31b66913284e66233e8280",
+    "name": "Events in Jimbaran",
+    "location": "Jimbaran",
+    "description": "Find public events in Jimbaran, Bali. Sports, social, wellness, tech and AI, and community meetups — browse and RSVP on BaliSquad.",
+    "start_utc": "2026-12-17T00:00:00Z",
+    "finish_utc": null,
+    "all_day": false,
+    "area": "Other",
+    "category": "Surf",
+    "cost": null,
+    "free": false,
+    "source_url": "https://balisquad.com/event/in/jimbaran",
+    "source": "balisquad",
+    "discovered_at": "2026-12-16T08:11:30.725793Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 0,
     "status": "confirmed"
   },
   {
@@ -1116,7 +1059,7 @@
     "source_url": "https://miranesia.com/bali/kuta/international-conference-on-science-technology-2026-12-17-7a198e0a3288/",
     "source": "miranesia",
     "discovered_at": "2026-12-03T19:06:59.282499Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1135,7 +1078,7 @@
     "source_url": "https://miranesia.com/bali/canggu/build-your-first-ai-agent-2026-12-17-47ccfa3f01fc/",
     "source": "miranesia",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1143,7 +1086,7 @@
     "uid": "31ff1b3cfd2c3e77af7e3c1863f2d09b9f4c7cf9",
     "name": "Intermediate Indonesian Language Class",
     "location": "BukitHub Coworking ( 24x7 ), Uluwatu",
-    "description": "3 going · Living in Bali and ready to take your Bahasa Indonesia to the next level? Join our Advanced Indonesian Language Class , A dynamic session desi...",
+    "description": "4 going · Living in Bali and ready to take your Bahasa Indonesia to the next level? Join our Advanced Indonesian Language Class , A dynamic session desi...",
     "start_utc": "2026-12-17T05:00:00Z",
     "finish_utc": "2026-12-17T06:00:00Z",
     "all_day": false,
@@ -1154,8 +1097,8 @@
     "source_url": "https://balisquad.com/event/bukithub-coworking-XoEV7F",
     "source": "balisquad",
     "discovered_at": "2026-12-12T08:58:26.530927Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
-    "sequence": 1,
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 2,
     "status": "confirmed"
   },
   {
@@ -1173,7 +1116,7 @@
     "source_url": "https://balisquad.com/event/savaya-GZXuLD",
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1181,7 +1124,7 @@
     "uid": "a371cb62df8c370931ebc67aa7b21c7100f964ee",
     "name": "Coffee Social Mixer #7",
     "location": "Mr. Summit Uluwatu",
-    "description": "5 going · Good conversations. Great connections. A little time away from the daily hustle. Join us for Coffee Social Mixer , a relaxed meetup to meet ne...",
+    "description": "7 going · Good conversations. Great connections. A little time away from the daily hustle. Join us for Coffee Social Mixer , a relaxed meetup to meet ne...",
     "start_utc": "2026-12-17T06:30:00Z",
     "finish_utc": "2026-12-17T07:30:00Z",
     "all_day": false,
@@ -1192,8 +1135,8 @@
     "source_url": "https://balisquad.com/event/mei-wvLK_q",
     "source": "balisquad",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
-    "sequence": 1,
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 2,
     "status": "confirmed"
   },
   {
@@ -1211,7 +1154,7 @@
     "source_url": "https://balisquad.com/event/sophie-anand-Npnf5G",
     "source": "balisquad",
     "discovered_at": "2026-12-12T08:58:26.530927Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1230,7 +1173,7 @@
     "source_url": "https://balisquad.com/event/zumana-bali-zdkHpQ",
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1249,7 +1192,26 @@
     "source_url": "https://miranesia.com/bali/sanur/digital-literacy-circle-2026-12-17-31b4e2206428/",
     "source": "miranesia",
     "discovered_at": "2026-12-11T08:41:54.559073Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 0,
+    "status": "confirmed"
+  },
+  {
+    "uid": "c2e77ef3f6eb4476305616ceb667a17b0116bddf",
+    "name": "Personal Branding Workshop",
+    "location": "Tribal Bali Coworking Hostel, Canggu",
+    "description": "1 going · ​A hands-on personal branding workshop for founders. ​You've put so much into building your company. Let's spend a little time on the person b...",
+    "start_utc": "2026-12-17T09:00:00Z",
+    "finish_utc": "2026-12-17T10:00:00Z",
+    "all_day": false,
+    "area": "Canggu",
+    "category": "Arts & Culture",
+    "cost": null,
+    "free": false,
+    "source_url": "https://balisquad.com/event/tribal-bali-1--SprLd",
+    "source": "balisquad",
+    "discovered_at": "2026-12-16T08:11:30.725793Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1257,7 +1219,7 @@
     "uid": "bbd5c0bdf7c70c261fa6df7978ad1deb41a669ee",
     "name": "💔 DATING IN CANGGU SUCKS",
     "location": "Padi Restaurant and Bar, Canggu",
-    "description": "1 going · If you're staying, why do you date like you're leaving? Love Talk: deep conversations for people who love to challenge clichés, and grow. 🔥 M...",
+    "description": "3 going · If you're staying, why do you date like you're leaving? Love Talk: deep conversations for people who love to challenge clichés, and grow. 🔥 M...",
     "start_utc": "2026-12-17T09:30:00Z",
     "finish_utc": "2026-12-17T10:30:00Z",
     "all_day": false,
@@ -1268,8 +1230,8 @@
     "source_url": "https://balisquad.com/event/loko-community-1-CJjWUy",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
-    "sequence": 0,
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 1,
     "status": "confirmed"
   },
   {
@@ -1287,7 +1249,7 @@
     "source_url": "https://balisquad.com/event/dima-DppBWc",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1295,7 +1257,7 @@
     "uid": "d4695929cdd5cfff66fcbd8f467c57cc8cd4ed98",
     "name": "AI Project Showcase - OutBox AI",
     "location": "AT 06 ( Dine | Coworking | Gym | Wellness | Events | Catering ) TRAIN AT SIX, Canggu",
-    "description": "1 going · OutBox AI Project Showcase: Show What You Built with AI ​Built an AI tool, automated a task, or found a workflow that makes your work easier?...",
+    "description": "2 going · OutBox AI Project Showcase: Show What You Built with AI ​Built an AI tool, automated a task, or found a workflow that makes your work easier?...",
     "start_utc": "2026-12-17T10:30:00Z",
     "finish_utc": "2026-12-17T13:00:00Z",
     "all_day": false,
@@ -1306,8 +1268,8 @@
     "source_url": "https://balisquad.com/event/at-06-8Atg8J",
     "source": "balisquad",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
-    "sequence": 0,
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 1,
     "status": "confirmed"
   },
   {
@@ -1325,7 +1287,7 @@
     "source_url": "https://balisquad.com/event/nicholas-levenstein-RWxHwA",
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 1,
     "status": "confirmed"
   },
@@ -1344,7 +1306,7 @@
     "source_url": "https://miranesia.com/bali/canggu/canggu-ai-meetup-2026-12-17-738668d8fe1b/",
     "source": "miranesia",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1352,7 +1314,7 @@
     "uid": "d967602fe2ca3f0f19cd9a69dfd094a77e95ff99",
     "name": "OutBox AI Project Showcase",
     "location": "AT 06 TRAIN AT SIX, Batu Bolong",
-    "description": "Bring an AI project—finished or still in progress—for a 3–5 minute live demo, audience feedback and connections with potential collaborators. AI builders and curious newcomers can compare practical automation approaches; attendees may be photographed or recorded for a recap. (Organizer: Maleo Admin) Register: https://nomeo.io/m/gCFNN",
+    "description": "Bring an AI project—finished or still in progress—for a 3–5 minute live demo, audience feedback and connections with potential collaborators. AI builders and curious newcomers can compare practical automation approaches; attendees may be photographed or recorded for a recap. (Organizer: Maleo Admin) Register: https://lu.ma/amhj1gsy",
     "start_utc": "2026-12-17T10:30:00Z",
     "finish_utc": "2026-12-17T13:30:00Z",
     "all_day": false,
@@ -1363,8 +1325,8 @@
     "source_url": "https://miranesia.com/bali/canggu/outbox-ai-project-showcase-2026-12-17-786be0c6efc0/",
     "source": "miranesia",
     "discovered_at": "2026-12-10T07:11:33.487624Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
-    "sequence": 1,
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 2,
     "status": "confirmed"
   },
   {
@@ -1382,7 +1344,7 @@
     "source_url": "https://tropicalnomad.id/events#12s906thvnq96ci",
     "source": "tropicalnomad",
     "discovered_at": "2026-12-09T02:57:07.626761Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1402,8 +1364,8 @@
     "source": "miranesia",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 0,
-    "status": "confirmed"
+    "sequence": 1,
+    "status": "stale"
   },
   {
     "uid": "07bae68998ae71853ed07e99cf2488f014cf5f43",
@@ -1420,7 +1382,7 @@
     "source_url": "https://balisquad.com/event/secret-comedy-night-bali-SYu8M-",
     "source": "balisquad",
     "discovered_at": "2026-12-12T08:58:26.530927Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1439,7 +1401,7 @@
     "source_url": "https://balisquad.com/event/mei-kgoqRs",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1458,7 +1420,7 @@
     "source_url": "https://balisquad.com/event/the-melting-pot-saloon-DufiTp",
     "source": "balisquad",
     "discovered_at": "2026-12-12T08:58:26.530927Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1477,7 +1439,7 @@
     "source_url": "https://balisquad.com/event/in/ubud",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1497,8 +1459,8 @@
     "source": "balisquad",
     "discovered_at": "2026-12-12T08:58:26.530927Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 1,
-    "status": "confirmed"
+    "sequence": 2,
+    "status": "stale"
   },
   {
     "uid": "5ab53ecef3f858ae33528468b77bde19108ebb8e",
@@ -1515,7 +1477,7 @@
     "source_url": "https://www.nowbali.co.id/upcoming-events/beautiverse-2026-green-beauty-for-the-future-of-wellbeing/",
     "source": "now_bali",
     "discovered_at": "2026-11-10T22:36:19.091949Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1534,7 +1496,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/field-fest-2026/",
     "source": "honeycombers",
     "discovered_at": "2026-12-01T07:58:23.289639Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1553,7 +1515,7 @@
     "source_url": "https://luma.com/l56k8x0i",
     "source": "luma",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1572,7 +1534,7 @@
     "source_url": "https://balisquad.com/event/bali-remote-tribe-1-Ary3gF",
     "source": "balisquad",
     "discovered_at": "2026-12-12T08:58:26.530927Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1591,7 +1553,7 @@
     "source_url": "https://balisquad.com/event/savaya-fz8Aoe",
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1610,7 +1572,7 @@
     "source_url": "https://balisquad.com/event/zumana-bali-DZpmCP",
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1629,7 +1591,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/tea-temazcal-by-the-ocean-in-ujung/",
     "source": "honeycombers",
     "discovered_at": "2026-12-12T08:58:26.530927Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 2,
     "status": "confirmed"
   },
@@ -1648,7 +1610,7 @@
     "source_url": "https://balisquad.com/event/bali-volleyball-academy-5Sk-g2",
     "source": "balisquad",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1667,7 +1629,7 @@
     "source_url": "https://balisquad.com/event/bukitsocial-6j-KDy",
     "source": "balisquad",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 1,
     "status": "confirmed"
   },
@@ -1686,28 +1648,9 @@
     "source_url": "https://www.meetup.com/balisquad/events/317787836/",
     "source": "meetup",
     "discovered_at": "2026-12-12T08:58:26.530927Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
-  },
-  {
-    "uid": "e9e4e8fc706e2e0d54579197056ded574ac1db3e",
-    "name": "GILA GAMES S1E03 🎲",
-    "location": "Padi Restaurant and Bar, Canggu",
-    "description": "1 going · GILA GAMES S1E03 🎲 Don't Get Caught Sitting Down! Get ready for a game night like no other! Squares on the floor, rules that can change mid-g...",
-    "start_utc": "2026-12-18T10:00:00Z",
-    "finish_utc": "2026-12-18T13:00:00Z",
-    "all_day": false,
-    "area": "Canggu",
-    "category": "Arts & Culture",
-    "cost": null,
-    "free": false,
-    "source_url": "https://balisquad.com/event/loko-community-1-xcj2fT",
-    "source": "balisquad",
-    "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-13T07:07:45.351325Z",
-    "sequence": 1,
-    "status": "stale"
   },
   {
     "uid": "98b73ac7b89a66eb12e02cb8ee6f0024263f34de",
@@ -1724,7 +1667,7 @@
     "source_url": "https://balisquad.com/event/mei-njOCLt",
     "source": "balisquad",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1743,7 +1686,7 @@
     "source_url": "https://balisquad.com/event/secret-comedy-night-bali-Bekp76",
     "source": "balisquad",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1762,7 +1705,7 @@
     "source_url": "https://balisquad.com/event/say-less-bali-juMvjR",
     "source": "balisquad",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1781,7 +1724,7 @@
     "source_url": "https://balisquad.com/event/hafla-bali-BOrCSq",
     "source": "balisquad",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1800,7 +1743,7 @@
     "source_url": "https://www.meetup.com/nomads-giving-back-bali-community/events/317806561/",
     "source": "meetup",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1819,7 +1762,7 @@
     "source_url": "https://balisquad.com/event/the-canggu-studio-1dkbev",
     "source": "balisquad",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 1,
     "status": "confirmed"
   },
@@ -1838,7 +1781,7 @@
     "source_url": "https://balisquad.com/event/learnly-society-x7ZlRr",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1846,7 +1789,7 @@
     "uid": "a41c2d6e2b0dcde054187e9ba5a52354025a8aa4",
     "name": "Empowered You Women's Circle",
     "location": "Little Brew Bali, Others",
-    "description": "11 going · Empowered You Women's Circle 🌸 A space to connect, share, learn, and grow together. Empowered You Women's Circle is a safe and welcoming spa...",
+    "description": "13 going · Empowered You Women's Circle 🌸 A space to connect, share, learn, and grow together. Empowered You Women's Circle is a safe and welcoming spa...",
     "start_utc": "2026-12-19T03:00:00Z",
     "finish_utc": "2026-12-19T05:00:00Z",
     "all_day": false,
@@ -1857,8 +1800,8 @@
     "source_url": "https://balisquad.com/event/loko-community-1-jB3SZ7",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
-    "sequence": 0,
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 1,
     "status": "confirmed"
   },
   {
@@ -1876,7 +1819,7 @@
     "source_url": "https://balisquad.com/event/teguh-priono-2-UMXzT9",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1895,7 +1838,7 @@
     "source_url": "https://balisquad.com/event/savaya-TliGDz",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1914,7 +1857,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/expat-roasters-taste-all-around-saturday-monthly-tastings-december/",
     "source": "honeycombers",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1933,7 +1876,7 @@
     "source_url": "https://balisquad.com/event/zumana-bali-vp67JG",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1952,7 +1895,7 @@
     "source_url": "https://balisquad.com/event/sophie-anand-4RTe-E",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1971,7 +1914,7 @@
     "source_url": "https://balisquad.com/event/ema-ifuDtX",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -1990,7 +1933,7 @@
     "source_url": "https://balisquad.com/event/mei-Sizl57",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2009,7 +1952,7 @@
     "source_url": "https://balisquad.com/event/secret-comedy-night-bali-70r6sv",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2028,7 +1971,7 @@
     "source_url": "https://balisquad.com/event/terminusbali-nrH7Zz",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2047,7 +1990,7 @@
     "source_url": "https://balisquad.com/event/in/kerobokan",
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2066,7 +2009,7 @@
     "source_url": "https://balisquad.com/event/nagomiscape-uAorN2",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2086,8 +2029,8 @@
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 0,
-    "status": "confirmed"
+    "sequence": 1,
+    "status": "stale"
   },
   {
     "uid": "6264b248486ee7a57f2e5315edc5fef7559eb921",
@@ -2104,9 +2047,47 @@
     "source_url": "https://thehoneycombers.com/bali/event/amarta-sunday-market-by-the-sea/",
     "source": "honeycombers",
     "discovered_at": "2026-12-06T23:41:02.781879Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
+  },
+  {
+    "uid": "0495f4cd04e2d9e2171b2bede461c46641569267",
+    "name": "Jackie Hollander - Savaya",
+    "location": "Savaya Bali, Uluwatu",
+    "description": "1 going · Emerging from San Francisco's eclectic underground, Jackie Hollander has carved out her place in dance music as a producer and DJ known for hy...",
+    "start_utc": "2026-12-20T05:00:00Z",
+    "finish_utc": null,
+    "all_day": false,
+    "area": "Uluwatu",
+    "category": "Arts & Culture",
+    "cost": null,
+    "free": false,
+    "source_url": "https://balisquad.com/event/savaya-SpjT3d",
+    "source": "balisquad",
+    "discovered_at": "2026-12-16T08:11:30.725793Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 0,
+    "status": "confirmed"
+  },
+  {
+    "uid": "4a649afb32792c53dcd2909e6934df979bf4fe1f",
+    "name": "Hiphop Night at Vault",
+    "location": "Canggu",
+    "description": "1 going · FREE ENTRY! 🔥 Mention WE WILL PARTY at the door. Men: 40 spots only Ladies: Unlimited Until 11:30 PM 21+ | Physical ID required",
+    "start_utc": "2026-12-20T05:16:25Z",
+    "finish_utc": "2026-12-20T19:00:00Z",
+    "all_day": false,
+    "area": "Canggu",
+    "category": "Arts & Culture",
+    "cost": null,
+    "free": false,
+    "source_url": "https://balisquad.com/event/willuam-kurniawan-YklhRl",
+    "source": "balisquad",
+    "discovered_at": "2026-12-16T08:11:30.725793Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 0,
+    "status": "cancelled"
   },
   {
     "uid": "0d3de095bd796356d3ca062cdb40627a2f53fadf",
@@ -2123,7 +2104,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/watch-dine-swim/",
     "source": "honeycombers",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2142,7 +2123,7 @@
     "source_url": "https://luma.com/l4xhayh3",
     "source": "luma",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2161,7 +2142,7 @@
     "source_url": "https://bitcoinindonesia.xyz/bitcoin_event/bitcoin-for-merchants-use-bitcoin-for-your-business-bali-bitcoin-island-12/",
     "source": "bitcoinid_bali",
     "discovered_at": "2026-12-08T05:49:48.117507Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2169,7 +2150,7 @@
     "uid": "2cabb017a78893e66d390d963fac636d6b6f19fc",
     "name": "Bitcoin for Merchants",
     "location": "Bitcoin House, Canggu",
-    "description": "See how Bitcoin can work at the checkout, with peer learning from local shops and a look at Bali’s closed-loop Bitcoin system. Business owners and newcomers can explore merchant onboarding, point-of-sale tools and a tour of Bitcoin House. (Organizer: Bitcoin Indonesia) Register: https://www.eventbrite.com/e/bitcoin-for-merchants-use-bitcoin-for-your-business-bali-bitcoin-island-tickets-1249765264549",
+    "description": "See how Bitcoin can work at the checkout, with peer learning from local shops and a look at Bali’s closed-loop Bitcoin system. Business owners and newcomers can explore merchant onboarding, point-of-sale tools and a tour of Bitcoin House. (Organizer: Bitcoin Indonesia) Register: https://lu.ma/7kk601zn",
     "start_utc": "2026-12-21T08:30:00Z",
     "finish_utc": "2026-12-21T10:30:00Z",
     "all_day": false,
@@ -2180,8 +2161,8 @@
     "source_url": "https://miranesia.com/bali/canggu/bitcoin-for-merchants-2026-12-21-d22f8aef6f96/",
     "source": "miranesia",
     "discovered_at": "2026-12-08T05:49:48.117507Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
-    "sequence": 0,
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 1,
     "status": "confirmed"
   },
   {
@@ -2199,7 +2180,7 @@
     "source_url": "https://bitcoinindonesia.xyz/bitcoin_event/bitcoin-meetup-canggu-13/",
     "source": "bitcoinid_bali",
     "discovered_at": "2026-12-08T05:49:48.117507Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2218,7 +2199,7 @@
     "source_url": "https://bitcoinindonesia.xyz/bitcoin_event/bitcoin-for-beginners-42/",
     "source": "bitcoinid_bali",
     "discovered_at": "2026-12-08T05:49:48.117507Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2226,7 +2207,7 @@
     "uid": "8be8b59729443ab0c4de501dafa5a0bd6464eb09",
     "name": "Bitcoin for Beginners",
     "location": "Bitcoin House, Canggu",
-    "description": "Learn Bitcoin’s foundations, buying and everyday use, alongside practical guidance for keeping it securely stored. Explore hardware wallets, mining devices and a dedicated library, then connect with fellow attendees and bring questions. (Organizer: Bitcoin Indonesia) Register: https://www.eventbrite.com/e/bitcoin-for-beginners-tickets-2004857604063",
+    "description": "Learn Bitcoin’s foundations, buying and everyday use, alongside practical guidance for keeping it securely stored. Explore hardware wallets, mining devices and a dedicated library, then connect with fellow attendees and bring questions. (Organizer: Bitcoin Indonesia) Register: https://lu.ma/xk7g6t8f",
     "start_utc": "2026-12-21T09:00:00Z",
     "finish_utc": "2026-12-21T10:30:00Z",
     "all_day": false,
@@ -2237,8 +2218,8 @@
     "source_url": "https://miranesia.com/bali/canggu/bitcoin-for-beginners-2026-12-21-53438644f5f0/",
     "source": "miranesia",
     "discovered_at": "2026-12-08T05:49:48.117507Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
-    "sequence": 0,
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
+    "sequence": 1,
     "status": "confirmed"
   },
   {
@@ -2256,7 +2237,7 @@
     "source_url": "https://miranesia.com/bali/canggu/bitcoin-meetup-canggu-2026-12-21-b2c7aae683ed/",
     "source": "miranesia",
     "discovered_at": "2026-12-08T05:49:48.117507Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2276,8 +2257,8 @@
     "source": "balisquad",
     "discovered_at": "2026-12-10T07:11:33.487624Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 0,
-    "status": "confirmed"
+    "sequence": 1,
+    "status": "stale"
   },
   {
     "uid": "3bce20938045b499d43652aa2465b52208c7e0f9",
@@ -2295,6 +2276,25 @@
     "source": "honeycombers",
     "discovered_at": "2026-12-11T08:41:54.559073Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
+    "sequence": 1,
+    "status": "stale"
+  },
+  {
+    "uid": "920c3265be1f7e54a721c1cb86c3f5d3e4a27417",
+    "name": "Events in Pererenan",
+    "location": "Pererenan",
+    "description": "Find public events in Pererenan, Bali. Sports, social, wellness, tech and AI, and community meetups — browse and RSVP on BaliSquad.",
+    "start_utc": "2026-12-22T09:00:00Z",
+    "finish_utc": null,
+    "all_day": false,
+    "area": "Canggu",
+    "category": "Surf",
+    "cost": null,
+    "free": false,
+    "source_url": "https://balisquad.com/event/in/pererenan",
+    "source": "balisquad",
+    "discovered_at": "2026-12-16T08:11:30.725793Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2313,7 +2313,7 @@
     "source_url": "https://miranesia.com/bali/canggu/agentic-engineering-and-vibe-coding-meetup-2026-12-22-2d66bc12ae1f/",
     "source": "miranesia",
     "discovered_at": "2026-12-08T05:49:48.117507Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2332,7 +2332,7 @@
     "source_url": "https://luma.com/2qawuw6o",
     "source": "luma",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2351,28 +2351,9 @@
     "source_url": "https://miranesia.com/bali/canggu/ai-for-everyone-with-harry-verity-2026-12-22-aebe7f03af72/",
     "source": "miranesia",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
-  },
-  {
-    "uid": "0ed1ce90b8a81e16ab41047e6c12fbac373e7678",
-    "name": "Events in Denpasar",
-    "location": "Denpasar",
-    "description": "Find public events in Denpasar, Bali. Sports, social, wellness, tech and AI, and community meetups — browse and RSVP on BaliSquad.",
-    "start_utc": "2026-12-23T03:00:00Z",
-    "finish_utc": null,
-    "all_day": false,
-    "area": "Denpasar",
-    "category": "Surf",
-    "cost": null,
-    "free": false,
-    "source_url": "https://balisquad.com/event/in/denpasar",
-    "source": "balisquad",
-    "discovered_at": "2026-12-01T07:58:23.289639Z",
-    "last_seen_at": "2026-12-13T07:07:45.351325Z",
-    "sequence": 1,
-    "status": "stale"
   },
   {
     "uid": "183175ac1b1838ac4bf519365e0a589829610fb0",
@@ -2389,7 +2370,7 @@
     "source_url": "https://balisquad.com/event/livit-hub-4IMZ37",
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2408,7 +2389,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/christmas-at-koro-bali-a-season-to-gather-around-the-table/",
     "source": "honeycombers",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2427,7 +2408,7 @@
     "source_url": "https://balisquad.com/event/savaya-GZXuLD",
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2446,7 +2427,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/christmas-at-aloft/",
     "source": "honeycombers",
     "discovered_at": "2026-12-09T02:57:07.626761Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2465,7 +2446,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/waatu-kurisumasu-christmas-eve-dinner/",
     "source": "honeycombers",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2484,7 +2465,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/christmas-dinner-in-ubud-2026-at-oryn/",
     "source": "honeycombers",
     "discovered_at": "2026-12-03T19:06:59.282499Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 2,
     "status": "confirmed"
   },
@@ -2503,7 +2484,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/the-gift-of-presence/",
     "source": "honeycombers",
     "discovered_at": "2026-12-02T14:40:30.268381Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2522,7 +2503,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/oryn-smoke-spice-christmas/",
     "source": "honeycombers",
     "discovered_at": "2026-12-06T23:41:02.781879Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 2,
     "status": "confirmed"
   },
@@ -2541,7 +2522,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/the-christmas-glow/",
     "source": "honeycombers",
     "discovered_at": "2026-12-06T23:41:02.781879Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2560,7 +2541,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/a-season-to-feast/",
     "source": "honeycombers",
     "discovered_at": "2026-12-01T07:58:23.289639Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2579,28 +2560,9 @@
     "source_url": "https://thehoneycombers.com/bali/event/christmas-eve-dinner-at-tui-blue-berawa/",
     "source": "honeycombers",
     "discovered_at": "2026-12-06T23:41:02.781879Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
-  },
-  {
-    "uid": "769a1e839b353b2dc5667515eedcde5310aba4c4",
-    "name": "International buffet with turkey and mulled wine, live acoustic band. IDR 750,000++ per adult.",
-    "location": "Daily Social Bali, Sheraton Bali Kuta Resort",
-    "description": "Christmas Eve at Daily Social: a classic international buffet with turkey and mulled wine, and a live acoustic band. IDR 750,000++ per adult including unlimited selected non-alcoholic drinks. Kids aged 5-11 get 50% off (includes the buffet and unlimited selected non-alcoholic drinks). Children under 5 are free. Free-flow add-ons per person: IDR 650,000++ local beer; […]",
-    "start_utc": "2026-12-24T10:00:00Z",
-    "finish_utc": "2026-12-24T14:00:00Z",
-    "all_day": false,
-    "area": "Other",
-    "category": "Food & Drink",
-    "cost": "750,000",
-    "free": false,
-    "source_url": "https://thehoneycombers.com/bali/event/international-buffet-with-turkey-and-mulled-wine-live-acoustic-band-idr-750000-per-adult/",
-    "source": "honeycombers",
-    "discovered_at": "2026-12-11T08:41:54.559073Z",
-    "last_seen_at": "2026-12-13T07:07:45.351325Z",
-    "sequence": 1,
-    "status": "stale"
   },
   {
     "uid": "68a4bb8805647ea58718868505bf872fbc1c8a6e",
@@ -2617,7 +2579,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/buon-natale-at-bella-cucina/",
     "source": "honeycombers",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2636,7 +2598,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/christmas-eve-the-revival-feast/",
     "source": "honeycombers",
     "discovered_at": "2026-12-01T07:58:23.289639Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2655,7 +2617,7 @@
     "source_url": "https://bitcoinindonesia.xyz/bitcoin_event/belajar-bitcoin-di-bitcoin-house-bali-%e2%98%95%ef%b8%8f-bahasa-indonesia-10/",
     "source": "bitcoinid_bali",
     "discovered_at": "2026-12-11T08:41:54.559073Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2674,7 +2636,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/christmas-brunch-at-from-here-bali/",
     "source": "honeycombers",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2693,7 +2655,7 @@
     "source_url": "https://miranesia.com/bali/canggu/belajar-bitcoin-di-bitcoin-house-bali-2026-12-25-5312ea3625ad/",
     "source": "miranesia",
     "discovered_at": "2026-12-11T08:41:54.559073Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2712,7 +2674,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/tropical-christmas-brunch-at-jimbaran-gardens/",
     "source": "honeycombers",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2731,7 +2693,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/classic-christmas-brunch-at-bella-cucina/",
     "source": "honeycombers",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2750,7 +2712,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/merry-bright-brunch/",
     "source": "honeycombers",
     "discovered_at": "2026-12-11T08:41:54.559073Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2769,28 +2731,9 @@
     "source_url": "https://thehoneycombers.com/bali/event/christmas-lunch-dinner-in-the-heart-of-ubud/",
     "source": "honeycombers",
     "discovered_at": "2026-12-12T08:58:26.530927Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
-  },
-  {
-    "uid": "88379f8055a99fbabeed31759062bdfb686cfd9d",
-    "name": "Seafood BBQ, meat grill and babi guling with live music and dance. IDR 750,000++ per adult.",
-    "location": "Daily Social Bali, Sheraton Bali Kuta Resort",
-    "description": "Christmas night at Daily Social: seafood BBQ and meat grill with babi guling, pork ribs, chicken wings and beef, East meets West. Live acoustic band and fire or Balinese dance. IDR 750,000++ per adult including unlimited selected non-alcoholic drinks. Kids aged 5-11 get 50% off (includes the buffet and unlimited selected non-alcoholic drinks). Children under […]",
-    "start_utc": "2026-12-25T04:00:00Z",
-    "finish_utc": "2026-12-25T07:30:00Z",
-    "all_day": false,
-    "area": "Other",
-    "category": "Food & Drink",
-    "cost": "750.000",
-    "free": false,
-    "source_url": "https://thehoneycombers.com/bali/event/seafood-bbq-meat-grill-and-babi-guling-with-live-music-and-dance-idr-750000-per-adult/",
-    "source": "honeycombers",
-    "discovered_at": "2026-12-10T07:11:33.487624Z",
-    "last_seen_at": "2026-12-13T07:07:45.351325Z",
-    "sequence": 1,
-    "status": "stale"
   },
   {
     "uid": "c4aac14a0815edf0b58bf8820c7a8447fe07b404",
@@ -2807,7 +2750,7 @@
     "source_url": "https://miranesia.com/bali/canggu/bitcoin-workshop-2026-12-25-ee7991b5f8f3/",
     "source": "miranesia",
     "discovered_at": "2026-12-11T08:41:54.559073Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2826,7 +2769,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/christmas-flavours-the-chowk-at-taman-gita/",
     "source": "honeycombers",
     "discovered_at": "2026-12-12T08:58:26.530927Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2845,7 +2788,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/kurisumasu-teppanyaki-matsuri-at-ko-restaurant/",
     "source": "honeycombers",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2865,8 +2808,8 @@
     "source": "honeycombers",
     "discovered_at": "2026-12-12T08:58:26.530927Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 0,
-    "status": "confirmed"
+    "sequence": 1,
+    "status": "stale"
   },
   {
     "uid": "82bf119ad664c2d26276f71164059284f052fe75",
@@ -2883,7 +2826,7 @@
     "source_url": "https://miranesia.com/bali/denpasar/devfest-bali-2026-2026-12-26-39d853be494a/",
     "source": "miranesia",
     "discovered_at": "2026-12-12T08:58:26.530927Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2903,8 +2846,8 @@
     "source": "honeycombers",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 0,
-    "status": "confirmed"
+    "sequence": 1,
+    "status": "stale"
   },
   {
     "uid": "0c237b611f0d2b961a4eb7c72aff67885e17e9c1",
@@ -2921,28 +2864,9 @@
     "source_url": "https://thehoneycombers.com/bali/event/expat-roasters-taste-all-around-saturday-monthly-tastings-december/",
     "source": "honeycombers",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
-  },
-  {
-    "uid": "b45c7b4b9a376a836a71df1da2e46e05bb5b73ec",
-    "name": "Il Mercato di Natale at Bella Cucina",
-    "location": "Bella Cucina, InterContinental Bali Resort Jimbaran",
-    "description": "Celebrate Boxing Day the Italian way with an abundant spread of culinary favourites. Enjoy everything from freshly prepared pasta, artisanal breads to fine cheeses and Italian wines. Full Package IDR 1,149,000++ per person Inclusive of free-flow selected beverages Food-Only Package IDR 799,000++ per person Enjoy 50% off for children aged 7-12 years old. Complimentary for […]",
-    "start_utc": "2026-12-26T10:30:00Z",
-    "finish_utc": "2026-12-26T14:30:00Z",
-    "all_day": false,
-    "area": "Other",
-    "category": "Food & Drink",
-    "cost": "799,000",
-    "free": false,
-    "source_url": "https://thehoneycombers.com/bali/event/il-mercato-di-natale-at-bella-cucina/",
-    "source": "honeycombers",
-    "discovered_at": "2026-12-11T08:41:54.559073Z",
-    "last_seen_at": "2026-12-13T07:07:45.351325Z",
-    "sequence": 1,
-    "status": "stale"
   },
   {
     "uid": "691f9b6e88bd887fc022a4cba1feed3c404925f1",
@@ -2959,7 +2883,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/amarta-sunday-market-by-the-sea/",
     "source": "honeycombers",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2978,7 +2902,7 @@
     "source_url": "https://miranesia.com/bali/ubud/turn-your-idea-into-an-ai-powered-business-2026-12-28-e2963403e19b/",
     "source": "miranesia",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -2998,8 +2922,8 @@
     "source": "balisquad",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 0,
-    "status": "confirmed"
+    "sequence": 1,
+    "status": "stale"
   },
   {
     "uid": "55ad9ec7d5c93f7eb34845e6feca1eefbcca1411",
@@ -3017,6 +2941,25 @@
     "source": "honeycombers",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
+    "sequence": 1,
+    "status": "stale"
+  },
+  {
+    "uid": "2410372583827ce51cc4282274059d42e6483690",
+    "name": "Rooftop Sunset Yoga",
+    "location": "Livit Hub - Coworking Space, Sanur",
+    "description": "1 going · ​Reset your midweek rhythm with our Rooftop Sunset Yoga Session at Livit Hub. Every Wednesday, we gather on the rooftop for a calming flow sur... (weekly series)",
+    "start_utc": "2026-12-30T09:30:00Z",
+    "finish_utc": "2026-12-30T10:30:00Z",
+    "all_day": false,
+    "area": "Other",
+    "category": "Wellness",
+    "cost": null,
+    "free": false,
+    "source_url": "https://balisquad.com/event/livit-hub-4IMZ37",
+    "source": "balisquad",
+    "discovered_at": "2026-12-16T08:11:30.725793Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -3035,7 +2978,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/new-year-at-koro-bali-a-toast-to-new-beginnings/",
     "source": "honeycombers",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -3054,7 +2997,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/waatu-omisoka-new-years-eve-dinner/",
     "source": "honeycombers",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -3074,8 +3017,8 @@
     "source": "honeycombers",
     "discovered_at": "2026-12-11T08:41:54.559073Z",
     "last_seen_at": "2026-12-14T07:14:14.222506Z",
-    "sequence": 0,
-    "status": "confirmed"
+    "sequence": 1,
+    "status": "stale"
   },
   {
     "uid": "978ef5c1b053bd47828497cf6100912c3e91ecff",
@@ -3092,7 +3035,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/crown-place-cp-lounge-nye-party-2026-the-golden-era/",
     "source": "honeycombers",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -3111,7 +3054,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/light-of-joy-a-fireworks-countdown-at-beachfront-jimbaran-terrace/",
     "source": "honeycombers",
     "discovered_at": "2026-12-14T07:14:14.222506Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -3130,7 +3073,7 @@
     "source_url": "https://thehoneycombers.com/bali/event/new-year-countdown-at-aloft/",
     "source": "honeycombers",
     "discovered_at": "2026-12-13T07:07:45.351325Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -3149,7 +3092,7 @@
     "source_url": "https://www.meetup.com/nomads-giving-back-bali-community/events/317756621/",
     "source": "meetup",
     "discovered_at": "2026-12-10T07:11:33.487624Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -3168,7 +3111,7 @@
     "source_url": "https://balisquad.com/event/category/art",
     "source": "balisquad",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -3187,7 +3130,7 @@
     "source_url": "https://www.meetup.com/bali-start-ups-tech-community/events/317409516/",
     "source": "meetup",
     "discovered_at": "2026-12-08T05:49:48.117507Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -3206,7 +3149,7 @@
     "source_url": "https://www.meetup.com/bali-start-ups-tech-community/events/317409525/",
     "source": "meetup",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   },
@@ -3225,7 +3168,7 @@
     "source_url": "https://www.meetup.com/bali-start-ups-tech-community/events/317309546/",
     "source": "meetup",
     "discovered_at": "2026-12-15T13:31:07.624009Z",
-    "last_seen_at": "2026-12-15T13:31:07.624009Z",
+    "last_seen_at": "2026-12-16T08:11:30.725793Z",
     "sequence": 0,
     "status": "confirmed"
   }
