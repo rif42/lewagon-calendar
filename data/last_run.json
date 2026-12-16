@@ -1,6 +1,6 @@
 {
-  "ran_at": "2026-12-16T08:11:30.725793Z",
-  "event_count": 167,
+  "ran_at": "2026-12-16T23:36:49.742238Z",
+  "event_count": 164,
   "sources": {
     "baligasm": {
       "status": "error",
@@ -44,8 +44,8 @@
     },
     "luma": {
       "status": "ok",
-      "count": 4,
-      "normalized": 4
+      "count": 3,
+      "normalized": 3
     },
     "meetup": {
       "status": "ok",
@@ -54,8 +54,8 @@
     },
     "miranesia": {
       "status": "ok",
-      "count": 17,
-      "normalized": 17
+      "count": 14,
+      "normalized": 14
     },
     "notion_favolist": {
       "status": "ok",
