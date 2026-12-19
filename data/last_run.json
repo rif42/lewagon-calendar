@@ -1,13 +1,13 @@
 {
-  "ran_at": "2026-12-18T21:21:22.752809Z",
-  "event_count": 162,
+  "ran_at": "2026-12-19T20:38:25.941273Z",
+  "event_count": 165,
   "sources": {
     "baligasm": {
       "status": "error",
-      "count": 144,
+      "count": 138,
       "normalized": 0,
-      "normalize_errors": 144,
-      "error": "144 event(s) failed normalization"
+      "normalize_errors": 138,
+      "error": "138 event(s) failed normalization"
     },
     "balisquad": {
       "status": "ok",
@@ -15,15 +15,16 @@
       "normalized": 70
     },
     "bitcoinid_bali": {
-      "status": "ok",
-      "count": 5,
-      "normalized": 5
+      "status": "error",
+      "count": 0,
+      "normalized": 0,
+      "error": "parser assert failed: yielded 0 raw events (no dated links)"
     },
     "bitcoinonly": {
       "status": "error",
       "count": 0,
-      "error": "RuntimeError: parser assert failed: no upcoming blocks on https://bitcoinonly.events/bitcoin-indonesia/",
-      "normalized": 0
+      "normalized": 0,
+      "error": "parser assert failed: yielded 0 raw events (no dated links)"
     },
     "bwork": {
       "status": "error",
@@ -39,8 +40,8 @@
     },
     "honeycombers": {
       "status": "ok",
-      "count": 34,
-      "normalized": 34
+      "count": 36,
+      "normalized": 36
     },
     "luma": {
       "status": "ok",
@@ -49,8 +50,8 @@
     },
     "meetup": {
       "status": "ok",
-      "count": 4,
-      "normalized": 4
+      "count": 5,
+      "normalized": 5
     },
     "miranesia": {
       "status": "ok",
@@ -63,15 +64,15 @@
       "normalized": 59
     },
     "now_bali": {
+      "status": "error",
+      "count": 0,
+      "error": "RuntimeError: parser assert failed: no /upcoming-events/ links on ['https://nowbali.co.id/all-events/?month=December', 'https://nowbali.co.id/all-events/?month=January']",
+      "normalized": 0
+    },
+    "tropicalnomad": {
       "status": "ok",
       "count": 2,
       "normalized": 2
-    },
-    "tropicalnomad": {
-      "status": "error",
-      "count": 0,
-      "error": "RuntimeError: parser assert failed: no event payloads on https://tropicalnomad.id/events",
-      "normalized": 0
     },
     "bstc": {
       "status": "error",
