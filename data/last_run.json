@@ -1,13 +1,13 @@
 {
-  "ran_at": "2026-12-19T20:38:25.941273Z",
-  "event_count": 165,
+  "ran_at": "2026-12-20T20:50:01.583419Z",
+  "event_count": 159,
   "sources": {
     "baligasm": {
       "status": "error",
-      "count": 138,
+      "count": 134,
       "normalized": 0,
-      "normalize_errors": 138,
-      "error": "138 event(s) failed normalization"
+      "normalize_errors": 134,
+      "error": "134 event(s) failed normalization"
     },
     "balisquad": {
       "status": "ok",
@@ -29,14 +29,13 @@
     "bwork": {
       "status": "error",
       "count": 0,
-      "normalized": 0,
-      "error": "parser assert failed: yielded 0 raw events (no dated links)"
+      "error": "RuntimeError: parser assert failed: no event cards on https://bwork.id/canggu/",
+      "normalized": 0
     },
     "eventbrite": {
-      "status": "error",
-      "count": 0,
-      "normalized": 0,
-      "error": "parser assert failed: yielded 0 raw events (no dated links)"
+      "status": "ok",
+      "count": 5,
+      "normalized": 5
     },
     "honeycombers": {
       "status": "ok",
@@ -45,8 +44,8 @@
     },
     "luma": {
       "status": "ok",
-      "count": 2,
-      "normalized": 2
+      "count": 1,
+      "normalized": 1
     },
     "meetup": {
       "status": "ok",
