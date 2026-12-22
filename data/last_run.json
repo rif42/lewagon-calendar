@@ -1,13 +1,13 @@
 {
-  "ran_at": "2026-12-21T23:51:48.672675Z",
-  "event_count": 153,
+  "ran_at": "2026-12-22T22:33:29.499787Z",
+  "event_count": 149,
   "sources": {
     "baligasm": {
       "status": "error",
-      "count": 133,
+      "count": 156,
       "normalized": 0,
-      "normalize_errors": 133,
-      "error": "133 event(s) failed normalization"
+      "normalize_errors": 156,
+      "error": "156 event(s) failed normalization"
     },
     "balisquad": {
       "status": "ok",
@@ -15,37 +15,37 @@
       "normalized": 70
     },
     "bitcoinid_bali": {
-      "status": "ok",
-      "count": 6,
-      "normalized": 6
+      "status": "error",
+      "count": 0,
+      "normalized": 0,
+      "error": "parser assert failed: yielded 0 raw events (no dated links)"
     },
     "bitcoinonly": {
       "status": "error",
       "count": 0,
-      "error": "RuntimeError: parser assert failed: no upcoming blocks on https://bitcoinonly.events/bitcoin-indonesia/",
-      "normalized": 0
+      "normalized": 0,
+      "error": "parser assert failed: yielded 0 raw events (no dated links)"
     },
     "bwork": {
       "status": "error",
       "count": 0,
-      "normalized": 0,
-      "error": "parser assert failed: yielded 0 raw events (no dated links)"
+      "error": "RuntimeError: parser assert failed: no event cards on https://bwork.id/canggu/",
+      "normalized": 0
     },
     "eventbrite": {
-      "status": "error",
-      "count": 0,
-      "normalized": 0,
-      "error": "parser assert failed: yielded 0 raw events (no dated links)"
+      "status": "ok",
+      "count": 4,
+      "normalized": 4
     },
     "honeycombers": {
       "status": "ok",
-      "count": 33,
-      "normalized": 33
+      "count": 32,
+      "normalized": 32
     },
     "luma": {
       "status": "ok",
-      "count": 2,
-      "normalized": 2
+      "count": 1,
+      "normalized": 1
     },
     "meetup": {
       "status": "ok",
@@ -54,8 +54,8 @@
     },
     "miranesia": {
       "status": "ok",
-      "count": 9,
-      "normalized": 9
+      "count": 10,
+      "normalized": 10
     },
     "notion_favolist": {
       "status": "ok",
