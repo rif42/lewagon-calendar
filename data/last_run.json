@@ -1,18 +1,18 @@
 {
-  "ran_at": "2026-12-23T22:20:26.185444Z",
-  "event_count": 140,
+  "ran_at": "2026-12-24T22:16:02.651467Z",
+  "event_count": 153,
   "sources": {
     "baligasm": {
       "status": "error",
-      "count": 157,
+      "count": 154,
       "normalized": 0,
-      "normalize_errors": 157,
-      "error": "157 event(s) failed normalization"
+      "normalize_errors": 154,
+      "error": "154 event(s) failed normalization"
     },
     "balisquad": {
       "status": "ok",
-      "count": 70,
-      "normalized": 70
+      "count": 69,
+      "normalized": 69
     },
     "bitcoinid_bali": {
       "status": "ok",
@@ -39,8 +39,8 @@
     },
     "honeycombers": {
       "status": "ok",
-      "count": 32,
-      "normalized": 32
+      "count": 34,
+      "normalized": 34
     },
     "luma": {
       "status": "ok",
@@ -63,10 +63,9 @@
       "normalized": 59
     },
     "now_bali": {
-      "status": "error",
-      "count": 0,
-      "error": "RuntimeError: parser assert failed: no /upcoming-events/ links on ['https://nowbali.co.id/all-events/?month=December', 'https://nowbali.co.id/all-events/?month=January']",
-      "normalized": 0
+      "status": "ok",
+      "count": 1,
+      "normalized": 1
     },
     "tropicalnomad": {
       "status": "ok",
