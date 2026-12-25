@@ -1,13 +1,13 @@
 {
-  "ran_at": "2026-12-24T22:16:02.651467Z",
-  "event_count": 153,
+  "ran_at": "2026-12-25T22:14:55.577379Z",
+  "event_count": 162,
   "sources": {
     "baligasm": {
       "status": "error",
-      "count": 154,
+      "count": 147,
       "normalized": 0,
-      "normalize_errors": 154,
-      "error": "154 event(s) failed normalization"
+      "normalize_errors": 147,
+      "error": "147 event(s) failed normalization"
     },
     "balisquad": {
       "status": "ok",
@@ -15,32 +15,32 @@
       "normalized": 69
     },
     "bitcoinid_bali": {
-      "status": "ok",
-      "count": 4,
-      "normalized": 4
+      "status": "error",
+      "count": 0,
+      "normalized": 0,
+      "error": "parser assert failed: yielded 0 raw events (no dated links)"
     },
     "bitcoinonly": {
       "status": "error",
       "count": 0,
-      "error": "RuntimeError: parser assert failed: no upcoming blocks on https://bitcoinonly.events/bitcoin-indonesia/",
-      "normalized": 0
+      "normalized": 0,
+      "error": "parser assert failed: yielded 0 raw events (no dated links)"
     },
     "bwork": {
       "status": "error",
       "count": 0,
-      "normalized": 0,
-      "error": "parser assert failed: yielded 0 raw events (no dated links)"
+      "error": "RuntimeError: parser assert failed: no event cards on https://bwork.id/canggu/",
+      "normalized": 0
     },
     "eventbrite": {
-      "status": "error",
-      "count": 0,
-      "normalized": 0,
-      "error": "parser assert failed: yielded 0 raw events (no dated links)"
+      "status": "ok",
+      "count": 7,
+      "normalized": 7
     },
     "honeycombers": {
       "status": "ok",
-      "count": 34,
-      "normalized": 34
+      "count": 42,
+      "normalized": 42
     },
     "luma": {
       "status": "ok",
@@ -49,13 +49,13 @@
     },
     "meetup": {
       "status": "ok",
-      "count": 2,
-      "normalized": 2
+      "count": 1,
+      "normalized": 1
     },
     "miranesia": {
       "status": "ok",
-      "count": 9,
-      "normalized": 9
+      "count": 8,
+      "normalized": 8
     },
     "notion_favolist": {
       "status": "ok",
@@ -63,9 +63,10 @@
       "normalized": 59
     },
     "now_bali": {
-      "status": "ok",
-      "count": 1,
-      "normalized": 1
+      "status": "error",
+      "count": 0,
+      "error": "RuntimeError: parser assert failed: no /upcoming-events/ links on ['https://nowbali.co.id/all-events/?month=December', 'https://nowbali.co.id/all-events/?month=January']",
+      "normalized": 0
     },
     "tropicalnomad": {
       "status": "ok",
