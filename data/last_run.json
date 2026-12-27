@@ -1,13 +1,13 @@
 {
-  "ran_at": "2026-12-26T21:08:41.423318Z",
-  "event_count": 143,
+  "ran_at": "2026-12-27T21:37:33.297845Z",
+  "event_count": 146,
   "sources": {
     "baligasm": {
       "status": "error",
-      "count": 127,
+      "count": 128,
       "normalized": 0,
-      "normalize_errors": 127,
-      "error": "127 event(s) failed normalization"
+      "normalize_errors": 128,
+      "error": "128 event(s) failed normalization"
     },
     "balisquad": {
       "status": "ok",
@@ -15,32 +15,32 @@
       "normalized": 68
     },
     "bitcoinid_bali": {
-      "status": "error",
-      "count": 0,
-      "normalized": 0,
-      "error": "parser assert failed: yielded 0 raw events (no dated links)"
+      "status": "ok",
+      "count": 4,
+      "normalized": 4
     },
     "bitcoinonly": {
       "status": "error",
       "count": 0,
-      "normalized": 0,
-      "error": "parser assert failed: yielded 0 raw events (no dated links)"
+      "error": "RuntimeError: parser assert failed: no upcoming blocks on https://bitcoinonly.events/bitcoin-indonesia/",
+      "normalized": 0
     },
     "bwork": {
       "status": "error",
       "count": 0,
-      "error": "RuntimeError: parser assert failed: no event cards on https://bwork.id/canggu/",
-      "normalized": 0
+      "normalized": 0,
+      "error": "parser assert failed: yielded 0 raw events (no dated links)"
     },
     "eventbrite": {
-      "status": "ok",
-      "count": 6,
-      "normalized": 6
+      "status": "error",
+      "count": 0,
+      "normalized": 0,
+      "error": "parser assert failed: yielded 0 raw events (no dated links)"
     },
     "honeycombers": {
       "status": "ok",
-      "count": 42,
-      "normalized": 42
+      "count": 41,
+      "normalized": 41
     },
     "luma": {
       "status": "ok",
@@ -54,8 +54,8 @@
     },
     "miranesia": {
       "status": "ok",
-      "count": 7,
-      "normalized": 7
+      "count": 6,
+      "normalized": 6
     },
     "notion_favolist": {
       "status": "ok",
@@ -63,21 +63,20 @@
       "normalized": 59
     },
     "now_bali": {
-      "status": "error",
-      "count": 0,
-      "error": "RuntimeError: parser assert failed: no /upcoming-events/ links on ['https://nowbali.co.id/all-events/?month=December', 'https://nowbali.co.id/all-events/?month=January']",
-      "normalized": 0
+      "status": "ok",
+      "count": 1,
+      "normalized": 1
     },
     "tropicalnomad": {
       "status": "ok",
-      "count": 2,
-      "normalized": 2
+      "count": 1,
+      "normalized": 1
     },
     "bstc": {
       "status": "error",
       "count": 0,
-      "normalized": 0,
-      "error": "parser assert failed: yielded 0 raw events (no dated links)"
+      "error": "RuntimeError: parser assert failed: no dated /events/<slug> links on https://www.balistartupandtech.com/events",
+      "normalized": 0
     },
     "remotebuilders": {
       "status": "error",
