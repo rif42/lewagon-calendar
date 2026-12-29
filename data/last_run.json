@@ -1,18 +1,18 @@
 {
-  "ran_at": "2026-12-27T21:37:33.297845Z",
-  "event_count": 146,
+  "ran_at": "2026-12-29T01:19:06.258435Z",
+  "event_count": 154,
   "sources": {
     "baligasm": {
       "status": "error",
-      "count": 128,
+      "count": 125,
       "normalized": 0,
-      "normalize_errors": 128,
-      "error": "128 event(s) failed normalization"
+      "normalize_errors": 125,
+      "error": "125 event(s) failed normalization"
     },
     "balisquad": {
       "status": "ok",
-      "count": 68,
-      "normalized": 68
+      "count": 67,
+      "normalized": 67
     },
     "bitcoinid_bali": {
       "status": "ok",
@@ -32,30 +32,29 @@
       "error": "parser assert failed: yielded 0 raw events (no dated links)"
     },
     "eventbrite": {
-      "status": "error",
-      "count": 0,
-      "normalized": 0,
-      "error": "parser assert failed: yielded 0 raw events (no dated links)"
+      "status": "ok",
+      "count": 5,
+      "normalized": 5
     },
     "honeycombers": {
       "status": "ok",
-      "count": 41,
-      "normalized": 41
+      "count": 43,
+      "normalized": 43
     },
     "luma": {
       "status": "ok",
-      "count": 1,
-      "normalized": 1
+      "count": 5,
+      "normalized": 5
     },
     "meetup": {
       "status": "ok",
-      "count": 1,
-      "normalized": 1
+      "count": 4,
+      "normalized": 4
     },
     "miranesia": {
       "status": "ok",
-      "count": 6,
-      "normalized": 6
+      "count": 7,
+      "normalized": 7
     },
     "notion_favolist": {
       "status": "ok",
