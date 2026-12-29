@@ -1,6 +1,6 @@
 {
-  "ran_at": "2026-12-29T01:19:06.258435Z",
-  "event_count": 154,
+  "ran_at": "2026-12-29T22:53:52.451874Z",
+  "event_count": 147,
   "sources": {
     "baligasm": {
       "status": "error",
@@ -32,9 +32,10 @@
       "error": "parser assert failed: yielded 0 raw events (no dated links)"
     },
     "eventbrite": {
-      "status": "ok",
-      "count": 5,
-      "normalized": 5
+      "status": "error",
+      "count": 0,
+      "normalized": 0,
+      "error": "parser assert failed: yielded 0 raw events (no dated links)"
     },
     "honeycombers": {
       "status": "ok",
@@ -48,8 +49,8 @@
     },
     "meetup": {
       "status": "ok",
-      "count": 4,
-      "normalized": 4
+      "count": 6,
+      "normalized": 6
     },
     "miranesia": {
       "status": "ok",
