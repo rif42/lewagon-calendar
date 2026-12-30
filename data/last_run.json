@@ -1,23 +1,23 @@
 {
-  "ran_at": "2026-12-29T22:53:52.451874Z",
-  "event_count": 147,
+  "ran_at": "2026-12-30T23:00:30.079926Z",
+  "event_count": 149,
   "sources": {
     "baligasm": {
       "status": "error",
-      "count": 125,
+      "count": 120,
       "normalized": 0,
-      "normalize_errors": 125,
-      "error": "125 event(s) failed normalization"
+      "normalize_errors": 120,
+      "error": "120 event(s) failed normalization"
     },
     "balisquad": {
       "status": "ok",
-      "count": 67,
-      "normalized": 67
+      "count": 68,
+      "normalized": 68
     },
     "bitcoinid_bali": {
       "status": "ok",
-      "count": 4,
-      "normalized": 4
+      "count": 5,
+      "normalized": 5
     },
     "bitcoinonly": {
       "status": "error",
@@ -44,18 +44,18 @@
     },
     "luma": {
       "status": "ok",
-      "count": 5,
-      "normalized": 5
-    },
-    "meetup": {
-      "status": "ok",
       "count": 6,
       "normalized": 6
     },
+    "meetup": {
+      "status": "ok",
+      "count": 5,
+      "normalized": 5
+    },
     "miranesia": {
       "status": "ok",
-      "count": 7,
-      "normalized": 7
+      "count": 8,
+      "normalized": 8
     },
     "notion_favolist": {
       "status": "ok",
@@ -68,9 +68,10 @@
       "normalized": 1
     },
     "tropicalnomad": {
-      "status": "ok",
-      "count": 1,
-      "normalized": 1
+      "status": "error",
+      "count": 0,
+      "error": "RuntimeError: parser assert failed: no event payloads on https://tropicalnomad.id/events",
+      "normalized": 0
     },
     "bstc": {
       "status": "error",
