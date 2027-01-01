@@ -1,18 +1,18 @@
 {
-  "ran_at": "2026-12-31T22:53:42.573655Z",
-  "event_count": 163,
+  "ran_at": "2027-01-01T22:57:15.940897Z",
+  "event_count": 124,
   "sources": {
     "baligasm": {
       "status": "error",
-      "count": 64,
+      "count": 78,
       "normalized": 0,
-      "normalize_errors": 64,
-      "error": "64 event(s) failed normalization"
+      "normalize_errors": 78,
+      "error": "78 event(s) failed normalization"
     },
     "balisquad": {
       "status": "ok",
-      "count": 66,
-      "normalized": 66
+      "count": 67,
+      "normalized": 67
     },
     "bitcoinid_bali": {
       "status": "ok",
@@ -39,8 +39,8 @@
     },
     "honeycombers": {
       "status": "ok",
-      "count": 25,
-      "normalized": 25
+      "count": 27,
+      "normalized": 27
     },
     "luma": {
       "status": "ok",
@@ -49,13 +49,13 @@
     },
     "meetup": {
       "status": "ok",
-      "count": 4,
-      "normalized": 4
+      "count": 5,
+      "normalized": 5
     },
     "miranesia": {
       "status": "ok",
-      "count": 7,
-      "normalized": 7
+      "count": 9,
+      "normalized": 9
     },
     "notion_favolist": {
       "status": "ok",
@@ -63,9 +63,10 @@
       "normalized": 59
     },
     "now_bali": {
-      "status": "ok",
-      "count": 1,
-      "normalized": 1
+      "status": "error",
+      "count": 0,
+      "error": "RuntimeError: parser assert failed: no /upcoming-events/ links on ['https://nowbali.co.id/all-events/?month=January', 'https://nowbali.co.id/all-events/?month=February']",
+      "normalized": 0
     },
     "tropicalnomad": {
       "status": "error",
